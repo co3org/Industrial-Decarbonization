@@ -199,6 +199,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [Refining Sector Decarbonization Pathways and Technologies](topics/refining-decarbonization-pathways.md)
 - [Soda Ash Decarbonization Pathways (Europe, 2026)](topics/soda-ash-decarbonization-pathways.md)
 - [Small Modular Reactors for Industrial Heat and Power Decarbonization](topics/small-modular-reactors-industrial-decarbonization.md)
+- [Steam Cracking (Olefins) Decarbonization: Electric Furnaces and Europe's Cracker Closures (2026)](topics/steam-cracking-olefins-decarbonization.md)
 - [Steel Decarbonization Pathways and Technologies](topics/steel-decarbonization-pathways.md)
 - [Supply Chain Industrial Heat Decarbonization Blueprint 2026](topics/supply-chain-industrial-heat-decarbonization-2026.md)
 - [Utility Global H2Gen Electrochemical Hydrogen for Industrial Decarbonization (2026)](topics/utility-global-h2gen-industrial-decarbonization.md)
