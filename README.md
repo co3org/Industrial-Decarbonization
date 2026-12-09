@@ -180,6 +180,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [Chemical Industry Decarbonization Pathways and Technologies](topics/chemical-industry-decarbonization.md)
 - [Chemical Looping Reforming for Low-Carbon Hydrogen Production (2026)](topics/chemical-looping-reforming-hydrogen-decarbonization-2026.md)
 - [CO2 Utilization (CCU) Pathways for Industrial Decarbonization (2026)](topics/co2-utilization-ccu-industrial-decarbonization-2026.md)
+- [Copper Decarbonization Pathways (2026)](topics/copper-decarbonization-pathways.md)
 - [Data Centers and Digital Infrastructure Decarbonization Pathways](topics/data-centers-decarbonization.md)
 - [DOE Loan Programs Office Support for Industrial Decarbonization Projects](topics/doe-lpo-industrial-decarbonization-projects.md)
 - [EU JRC Factsheets on Emerging Technologies for Hard-to-Abate Industries (2026)](topics/eu-emerging-technologies-hard-to-abate-industries-2026.md)
