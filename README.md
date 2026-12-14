@@ -194,6 +194,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [Industrial Heat Pumps for Process Heat Decarbonization (2026)](topics/industrial-heat-pumps-decarbonization.md)
 - [Lime Decarbonization Pathways (Europe, 2026)](topics/lime-decarbonization-pathways.md)
 - [Magnesia and Refractories Decarbonization Pathways (Europe, 2026)](topics/magnesia-refractories-decarbonization-pathways.md)
+- [Methanol Decarbonization Pathways: Bio-Methanol, E-Methanol and the Pipeline Gap (2026)](topics/methanol-decarbonization-pathways.md)
 - [Mining Sector Decarbonization Pathways and Technologies](topics/mining-decarbonization-pathways.md)
 - [Nitric and Adipic Acid N2O Abatement (2026)](topics/nitric-adipic-acid-n2o-abatement.md)
 - [Pulp and Paper Decarbonization Pathways (Europe, 2026)](topics/pulp-paper-decarbonization-pathways.md)
