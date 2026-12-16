@@ -201,6 +201,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [Pure Oxyfuel Technology for Cement Decarbonization (2026)](topics/pure-oxyfuel-cement-decarbonization-2026.md)
 - [Recent Advances in Green Hydrogen for Steel Decarbonization (2026)](topics/green-hydrogen-steel-decarbonization.md)
 - [Refining Sector Decarbonization Pathways and Technologies](topics/refining-decarbonization-pathways.md)
+- [Semiconductor Manufacturing Decarbonization: Process F-Gases, Abatement and Fab Electricity (2026)](topics/semiconductor-manufacturing-decarbonization.md)
 - [Soda Ash Decarbonization Pathways (Europe, 2026)](topics/soda-ash-decarbonization-pathways.md)
 - [Small Modular Reactors for Industrial Heat and Power Decarbonization](topics/small-modular-reactors-industrial-decarbonization.md)
 - [Steam Cracking (Olefins) Decarbonization: Electric Furnaces and Europe's Cracker Closures (2026)](topics/steam-cracking-olefins-decarbonization.md)
