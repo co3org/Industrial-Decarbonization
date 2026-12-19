@@ -1,0 +1,9 @@
+sector,plant_archetype,typical_capacity_t_yr,avg_buyer_share_pct,abatement_lever,intensity_reduction_pct,abatement_cost_eur_tco2e,solo_buyer_roi_yrs,shared_funding_roi_yrs
+iron-steel,Integrated BF-BOF mill (export-oriented),2500000,12.0,Waste-heat recovery and top-gas recycling,15.0,35.0,34.08,4.09
+iron-steel,Integrated BF-BOF mill (export-oriented),2500000,12.0,DRI-EAF conversion (natural gas / green H2 ready),55.0,85.0,82.83,9.94
+cement,Integrated dry-process clinker plant,1000000,20.0,Clinker substitution with calcined clay (LC3),25.0,45.0,26.3,5.26
+cement,Integrated dry-process clinker plant,1000000,20.0,Post-combustion amine CCS retrofit (Brevik-scale),60.0,110.0,64.35,12.87
+aluminium,Primary Hall-Heroult smelter (coal/gas grid),350000,15.0,Smelter process efficiency and anode control,18.0,55.0,42.87,6.43
+aluminium,Secondary remelt and recycling casthouse,150000,25.0,Closed-loop scrap sorting and regenerative burners,30.0,30.0,14.04,3.51
+fertilisers,Natural-gas SMR ammonia plant,600000,18.0,Process CO2 capture and storage (CCS) retrofit,65.0,70.0,45.5,8.19
+fertilisers,Nitric acid production unit,400000,15.0,Tertiary N2O catalytic abatement,80.0,15.0,11.67,1.75

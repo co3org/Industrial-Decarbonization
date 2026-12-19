@@ -1,0 +1,802 @@
+[
+  {
+    "week_start_date": "2025-01-06",
+    "week_end_date": "2025-01-12",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.73,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-01-13",
+    "week_end_date": "2025-01-19",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 75.2,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-01-20",
+    "week_end_date": "2025-01-26",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 77.55,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-01-27",
+    "week_end_date": "2025-02-02",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 79.11,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-02-03",
+    "week_end_date": "2025-02-09",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 79.56,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-02-10",
+    "week_end_date": "2025-02-16",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.87,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-02-17",
+    "week_end_date": "2025-02-23",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 73.9,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-02-24",
+    "week_end_date": "2025-03-02",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.64,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-03-03",
+    "week_end_date": "2025-03-09",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 68.21,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-03-10",
+    "week_end_date": "2025-03-16",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 67.92,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-03-17",
+    "week_end_date": "2025-03-23",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.09,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-03-24",
+    "week_end_date": "2025-03-30",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.02,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-03-31",
+    "week_end_date": "2025-04-06",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 66.45,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-04-07",
+    "week_end_date": "2025-04-13",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 60.77,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-04-14",
+    "week_end_date": "2025-04-20",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 65.41,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-04-21",
+    "week_end_date": "2025-04-27",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 64.07,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-04-28",
+    "week_end_date": "2025-05-04",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 64.16,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-05-05",
+    "week_end_date": "2025-05-11",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 68.55,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-05-12",
+    "week_end_date": "2025-05-18",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.32,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-05-19",
+    "week_end_date": "2025-05-25",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.72,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-05-26",
+    "week_end_date": "2025-06-01",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.13,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-06-02",
+    "week_end_date": "2025-06-08",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.39,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-06-09",
+    "week_end_date": "2025-06-15",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 73.11,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-06-16",
+    "week_end_date": "2025-06-22",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 73.72,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-06-23",
+    "week_end_date": "2025-06-29",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.25,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-06-30",
+    "week_end_date": "2025-07-06",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.69,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-07-07",
+    "week_end_date": "2025-07-13",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.08,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-07-14",
+    "week_end_date": "2025-07-20",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.02,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-07-21",
+    "week_end_date": "2025-07-27",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.2,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-07-28",
+    "week_end_date": "2025-08-03",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.07,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-08-04",
+    "week_end_date": "2025-08-10",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.3,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-08-11",
+    "week_end_date": "2025-08-17",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.17,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-08-18",
+    "week_end_date": "2025-08-24",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.99,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-08-25",
+    "week_end_date": "2025-08-31",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.29,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-09-01",
+    "week_end_date": "2025-09-07",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 73.83,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-09-08",
+    "week_end_date": "2025-09-14",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 75.76,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-09-15",
+    "week_end_date": "2025-09-21",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 76.41,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-09-22",
+    "week_end_date": "2025-09-28",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 75.87,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-09-29",
+    "week_end_date": "2025-10-05",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 75.47,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-10-06",
+    "week_end_date": "2025-10-12",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.51,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-10-13",
+    "week_end_date": "2025-10-19",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 77.63,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-10-20",
+    "week_end_date": "2025-10-26",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.7,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-10-27",
+    "week_end_date": "2025-11-02",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.2,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-11-03",
+    "week_end_date": "2025-11-09",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 80.14,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-11-10",
+    "week_end_date": "2025-11-16",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 80.63,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-11-17",
+    "week_end_date": "2025-11-23",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 80.59,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-11-24",
+    "week_end_date": "2025-11-30",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 81.1,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-12-01",
+    "week_end_date": "2025-12-07",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 82.2,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-12-08",
+    "week_end_date": "2025-12-14",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 82.75,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2025-12-15",
+    "week_end_date": "2025-12-21",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 84.6,
+    "cbam_reference_price_eur": null,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2025-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-01-05",
+    "week_end_date": "2026-01-11",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 86.01,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-01-12",
+    "week_end_date": "2026-01-18",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 89.54,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-01-19",
+    "week_end_date": "2026-01-25",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 85.92,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-01-26",
+    "week_end_date": "2026-02-01",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 84.58,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-02-02",
+    "week_end_date": "2026-02-08",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 80.54,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-02-09",
+    "week_end_date": "2026-02-15",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 75.65,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-02-16",
+    "week_end_date": "2026-02-22",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.51,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-02-23",
+    "week_end_date": "2026-03-01",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.58,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-03-02",
+    "week_end_date": "2026-03-08",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.11,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-03-09",
+    "week_end_date": "2026-03-15",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 69.71,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-03-16",
+    "week_end_date": "2026-03-22",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 65.22,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-03-23",
+    "week_end_date": "2026-03-29",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 67.39,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-03-30",
+    "week_end_date": "2026-04-05",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 71.04,
+    "cbam_reference_price_eur": 75.36,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-04-06",
+    "week_end_date": "2026-04-12",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 70.86,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-04-13",
+    "week_end_date": "2026-04-19",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 72.4,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-04-20",
+    "week_end_date": "2026-04-26",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 74.11,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-04-27",
+    "week_end_date": "2026-05-03",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 73.19,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-05-04",
+    "week_end_date": "2026-05-10",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 73.43,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-05-11",
+    "week_end_date": "2026-05-17",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 74.17,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-05-18",
+    "week_end_date": "2026-05-24",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 74.3,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-05-25",
+    "week_end_date": "2026-05-31",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 77.29,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-06-01",
+    "week_end_date": "2026-06-07",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 77.33,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-06-08",
+    "week_end_date": "2026-06-14",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 75.36,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-06-15",
+    "week_end_date": "2026-06-21",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.16,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-06-22",
+    "week_end_date": "2026-06-28",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 79.87,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-06-29",
+    "week_end_date": "2026-07-05",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.63,
+    "cbam_reference_price_eur": 75.28,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-07-06",
+    "week_end_date": "2026-07-12",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.86,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-07-13",
+    "week_end_date": "2026-07-19",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 78.74,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-07-20",
+    "week_end_date": "2026-07-26",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 82.6,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-07-27",
+    "week_end_date": "2026-08-02",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 81.5,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-08-03",
+    "week_end_date": "2026-08-09",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 80.79,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-08-10",
+    "week_end_date": "2026-08-16",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 81.58,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-08-17",
+    "week_end_date": "2026-08-23",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 81.14,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-08-24",
+    "week_end_date": "2026-08-30",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 82.71,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-08-31",
+    "week_end_date": "2026-09-06",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 82.41,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-09-07",
+    "week_end_date": "2026-09-13",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 84.44,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-09-14",
+    "week_end_date": "2026-09-20",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 85.12,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-09-21",
+    "week_end_date": "2026-09-27",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 85.92,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-09-28",
+    "week_end_date": "2026-10-04",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 85.05,
+    "cbam_reference_price_eur": 82.32,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-10-05",
+    "week_end_date": "2026-10-11",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 84.3,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-10-12",
+    "week_end_date": "2026-10-18",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 86.37,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-10-19",
+    "week_end_date": "2026-10-25",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 85.17,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-10-26",
+    "week_end_date": "2026-11-01",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 88.04,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-11-02",
+    "week_end_date": "2026-11-08",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 89.5,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-11-09",
+    "week_end_date": "2026-11-15",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 88.39,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-11-16",
+    "week_end_date": "2026-11-22",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 84.56,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-11-23",
+    "week_end_date": "2026-11-29",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 83.16,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-11-30",
+    "week_end_date": "2026-12-06",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 84.06,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-12-07",
+    "week_end_date": "2026-12-13",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 82.62,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  },
+  {
+    "week_start_date": "2026-12-14",
+    "week_end_date": "2026-12-20",
+    "auction_platform": "EEX",
+    "weighted_avg_eur_tco2": 80.86,
+    "cbam_reference_price_eur": 85.49,
+    "source_url": "https://public.eex-group.com/eex/eua-auction-report/emission-spot-primary-market-auction-report-2026-data.xlsx"
+  }
+]

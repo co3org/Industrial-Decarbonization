@@ -1,0 +1,579 @@
+[
+  {
+    "id": "V01_steel_hrc_bf_bof_2026_verified",
+    "description": "Steel HRC (BF-BOF route) 2026 verified actuals, China, 10,000 t",
+    "input": {
+      "preset_id": "steel-hrc-bf-bof",
+      "sector": "iron-steel",
+      "year": 2026,
+      "tonnes": 10000,
+      "origin": "China",
+      "verified_status": true,
+      "verified_see": 2.1,
+      "default_intensity": 4.049,
+      "benchmark_tco2e_per_t": 1.37,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 2.1,
+      "fad": 1.3358,
+      "chargeable_emissions_per_tonne": 0.7643,
+      "certificates": 7642.5,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "629130.60",
+      "verified_bill_eur": "629130.60",
+      "unverified_bill_eur": "2566861.08",
+      "unverified_default_penalty_eur": "1937730.48",
+      "quarterly_holding_lockup_2027_eur": "82165.65"
+    }
+  },
+  {
+    "id": "V02_steel_hrc_bf_bof_2026_unverified",
+    "description": "Steel HRC (BF-BOF route) 2026 unverified EU defaults (+10% markup), China, 10,000 t",
+    "input": {
+      "preset_id": "steel-hrc-bf-bof",
+      "sector": "iron-steel",
+      "year": 2026,
+      "tonnes": 10000,
+      "origin": "China",
+      "verified_status": false,
+      "verified_see": 2.1,
+      "default_intensity": 4.049,
+      "benchmark_tco2e_per_t": 1.37,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 4.4539,
+      "fad": 1.3358,
+      "chargeable_emissions_per_tonne": 3.1182,
+      "certificates": 31181.5,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "2566861.08",
+      "verified_bill_eur": "629130.60",
+      "unverified_bill_eur": "2566861.08",
+      "unverified_default_penalty_eur": "1937730.48",
+      "quarterly_holding_lockup_2027_eur": "366046.17"
+    }
+  },
+  {
+    "id": "V03_steel_hrc_eaf_2026_verified",
+    "description": "Steel HRC (Scrap-EAF route) 2026 verified actuals, Turkiye, 10,000 t",
+    "input": {
+      "preset_id": "steel-hrc-eaf",
+      "sector": "iron-steel",
+      "year": 2026,
+      "tonnes": 10000,
+      "origin": "T\u00fcrkiye",
+      "verified_status": true,
+      "verified_see": 0.45,
+      "default_intensity": 4.049,
+      "benchmark_tco2e_per_t": 0.072,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 0.45,
+      "fad": 0.0702,
+      "chargeable_emissions_per_tonne": 0.3798,
+      "certificates": 3798,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "312651.36",
+      "verified_bill_eur": "312651.36",
+      "unverified_bill_eur": "3608661.84",
+      "unverified_default_penalty_eur": "3296010.48",
+      "quarterly_holding_lockup_2027_eur": "39266.64"
+    }
+  },
+  {
+    "id": "V04_steel_rebar_bf_bof_2027_verified",
+    "description": "Steel Rebar (BF-BOF) 2027 forward preview (FA=0.95), India, 5,000 t",
+    "input": {
+      "preset_id": "steel-rebar-bf-bof",
+      "sector": "iron-steel",
+      "year": 2027,
+      "tonnes": 5000,
+      "origin": "India",
+      "verified_status": true,
+      "verified_see": 2,
+      "default_intensity": 2.752,
+      "benchmark_tco2e_per_t": 1.364,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 85
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.95,
+      "markup_rate": 0.2,
+      "see_effective": 2,
+      "fad": 1.2958,
+      "chargeable_emissions_per_tonne": 0.7042,
+      "certificates": 3521,
+      "net_price_per_cert_eur": "85.00",
+      "bill_eur": "299285.00",
+      "verified_bill_eur": "299285.00",
+      "unverified_bill_eur": "852805.00",
+      "unverified_default_penalty_eur": "553520.00",
+      "quarterly_holding_lockup_2027_eur": "37410.63"
+    }
+  },
+  {
+    "id": "V05_steel_stainless_2030_verified",
+    "description": "Stainless steel HRC 2030 cliff (FA=0.515, 2028-30 benchmark 1.151), China, 2,500 t",
+    "input": {
+      "preset_id": "steel-stainless-hrc",
+      "sector": "iron-steel",
+      "year": 2030,
+      "tonnes": 2500,
+      "origin": "China",
+      "verified_status": true,
+      "verified_see": 2.35,
+      "default_intensity": 5.565,
+      "benchmark_tco2e_per_t": 1.151,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 95
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.515,
+      "markup_rate": 0.3,
+      "see_effective": 2.35,
+      "fad": 0.5928,
+      "chargeable_emissions_per_tonne": 1.7572,
+      "certificates": 4393.0875,
+      "net_price_per_cert_eur": "95.00",
+      "bill_eur": "417343.31",
+      "verified_bill_eur": "417343.31",
+      "unverified_bill_eur": "1577412.06",
+      "unverified_default_penalty_eur": "1160068.75",
+      "quarterly_holding_lockup_2027_eur": "36232.11"
+    }
+  },
+  {
+    "id": "V06_cement_cem1_2026_unverified",
+    "description": "Cement CEM I 2026 unverified defaults (+10% markup, direct+indirect), Algeria, 1,000 t",
+    "input": {
+      "preset_id": "cement-portland-cem1",
+      "sector": "cement",
+      "year": 2026,
+      "tonnes": 1000,
+      "origin": "Algeria",
+      "verified_status": false,
+      "verified_see": 0.9,
+      "default_intensity": 1.3,
+      "benchmark_tco2e_per_t": 0.666,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": true,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 1.43,
+      "fad": 0.6494,
+      "chargeable_emissions_per_tonne": 0.7807,
+      "certificates": 780.65,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "64263.11",
+      "verified_bill_eur": "20633.51",
+      "unverified_bill_eur": "64263.11",
+      "unverified_default_penalty_eur": "43629.60",
+      "quarterly_holding_lockup_2027_eur": "9541.92"
+    }
+  },
+  {
+    "id": "V07_cement_cem2_2030_verified",
+    "description": "Cement CEM II 2030 verified actuals (FA=0.515, direct+indirect), Egypt, 20,000 t",
+    "input": {
+      "preset_id": "cement-hydraulic-cem2",
+      "sector": "cement",
+      "year": 2030,
+      "tonnes": 20000,
+      "origin": "Egypt",
+      "verified_status": true,
+      "verified_see": 0.72,
+      "default_intensity": 1.077,
+      "benchmark_tco2e_per_t": 0.666,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 90
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": true,
+      "fa_factor": 0.515,
+      "markup_rate": 0.3,
+      "see_effective": 0.72,
+      "fad": 0.343,
+      "chargeable_emissions_per_tonne": 0.377,
+      "certificates": 7540.2,
+      "net_price_per_cert_eur": "90.00",
+      "bill_eur": "678618.00",
+      "verified_bill_eur": "678618.00",
+      "unverified_bill_eur": "1902798.00",
+      "unverified_default_penalty_eur": "1224180.00",
+      "quarterly_holding_lockup_2027_eur": "19642.50"
+    }
+  },
+  {
+    "id": "V08_aluminium_primary_2026_verified",
+    "description": "Primary unwrought aluminum (direct only) 2026 verified, Mozambique, 4,000 t",
+    "input": {
+      "preset_id": "aluminium-primary",
+      "sector": "aluminium",
+      "year": 2026,
+      "tonnes": 4000,
+      "origin": "Mozambique",
+      "verified_status": true,
+      "verified_see": 1.85,
+      "default_intensity": 2.203,
+      "benchmark_tco2e_per_t": 1.423,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 1.85,
+      "fad": 1.3874,
+      "chargeable_emissions_per_tonne": 0.4626,
+      "certificates": 1850.3,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "152316.70",
+      "verified_bill_eur": "152316.70",
+      "unverified_bill_eur": "341092.92",
+      "unverified_default_penalty_eur": "188776.22",
+      "quarterly_holding_lockup_2027_eur": "20503.85"
+    }
+  },
+  {
+    "id": "V09_aluminium_secondary_2026_verified",
+    "description": "Secondary remelted aluminum (direct only) 2026 verified, China, 4,000 t",
+    "input": {
+      "preset_id": "aluminium-secondary",
+      "sector": "aluminium",
+      "year": 2026,
+      "tonnes": 4000,
+      "origin": "China",
+      "verified_status": true,
+      "verified_see": 0.35,
+      "default_intensity": 2.203,
+      "benchmark_tco2e_per_t": 0.091,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 0.35,
+      "fad": 0.0887,
+      "chargeable_emissions_per_tonne": 0.2613,
+      "certificates": 1045.1,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "86032.63",
+      "verified_bill_eur": "86032.63",
+      "unverified_bill_eur": "768728.86",
+      "unverified_default_penalty_eur": "682696.23",
+      "quarterly_holding_lockup_2027_eur": "10847.72"
+    }
+  },
+  {
+    "id": "V10_fertiliser_ammonia_2026_verified",
+    "description": "Anhydrous ammonia (direct+indirect) 2026 verified, Egypt, 8,000 t",
+    "input": {
+      "preset_id": "fertiliser-ammonia",
+      "sector": "fertilisers",
+      "year": 2026,
+      "tonnes": 8000,
+      "origin": "Egypt",
+      "verified_status": true,
+      "verified_see": 2.1,
+      "default_intensity": 3.128,
+      "benchmark_tco2e_per_t": 1.522,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": true,
+      "fa_factor": 0.975,
+      "markup_rate": 0.01,
+      "see_effective": 2.1,
+      "fad": 1.484,
+      "chargeable_emissions_per_tonne": 0.6161,
+      "certificates": 4928.4,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "405705.89",
+      "verified_bill_eur": "405705.89",
+      "unverified_bill_eur": "1103305.32",
+      "unverified_default_penalty_eur": "697599.43",
+      "quarterly_holding_lockup_2027_eur": "53845.51"
+    }
+  },
+  {
+    "id": "V11_fertiliser_urea_2026_unverified_origin_cp",
+    "description": "Urea 2026 unverified (+1% fertilizer markup) with EUR 12/t origin carbon price (markup excluded from origin credit)",
+    "input": {
+      "preset_id": "fertiliser-urea",
+      "sector": "fertilisers",
+      "year": 2026,
+      "tonnes": 3000,
+      "origin": "China",
+      "verified_status": false,
+      "verified_see": 1.65,
+      "default_intensity": 2.72,
+      "benchmark_tco2e_per_t": 0.902,
+      "origin_carbon_price_eur": 12,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": true,
+      "fa_factor": 0.975,
+      "markup_rate": 0.01,
+      "see_effective": 2.7472,
+      "fad": 0.8795,
+      "chargeable_emissions_per_tonne": 1.8678,
+      "certificates": 5603.25,
+      "net_price_per_cert_eur": "70.32",
+      "bill_eur": "394999.74",
+      "verified_bill_eur": "162555.23",
+      "unverified_bill_eur": "394999.74",
+      "unverified_default_penalty_eur": "232444.51",
+      "quarterly_holding_lockup_2027_eur": "49969.61"
+    }
+  },
+  {
+    "id": "V12_steel_uk_origin_cp_verified",
+    "description": "Steel HRC (BF-BOF) from UK with EUR 45/t verified UK ETS carbon price, 2026",
+    "input": {
+      "preset_id": "steel-hrc-bf-bof",
+      "sector": "iron-steel",
+      "year": 2026,
+      "tonnes": 6000,
+      "origin": "United Kingdom",
+      "verified_status": true,
+      "verified_see": 1.95,
+      "default_intensity": 4.049,
+      "benchmark_tco2e_per_t": 1.37,
+      "origin_carbon_price_eur": 45,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 1.95,
+      "fad": 1.3358,
+      "chargeable_emissions_per_tonne": 0.6143,
+      "certificates": 3685.5,
+      "net_price_per_cert_eur": "37.32",
+      "bill_eur": "137542.86",
+      "verified_bill_eur": "137542.86",
+      "unverified_bill_eur": "807539.15",
+      "unverified_default_penalty_eur": "669996.29",
+      "quarterly_holding_lockup_2027_eur": "18151.52"
+    }
+  },
+  {
+    "id": "V13_exempt_origin_norway",
+    "description": "Exempt EEA origin (Norway) owes EUR 0.00 across all inputs",
+    "input": {
+      "preset_id": "aluminium-primary",
+      "sector": "aluminium",
+      "year": 2026,
+      "tonnes": 5000,
+      "origin": "Norway",
+      "verified_status": true,
+      "verified_see": 1.85,
+      "default_intensity": 2.203,
+      "benchmark_tco2e_per_t": 1.423,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": true,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.975,
+      "markup_rate": 0.1,
+      "see_effective": 0,
+      "fad": 0,
+      "chargeable_emissions_per_tonne": 0,
+      "certificates": 0,
+      "net_price_per_cert_eur": "0.00",
+      "bill_eur": "0.00",
+      "verified_bill_eur": "0.00",
+      "unverified_bill_eur": "0.00",
+      "unverified_default_penalty_eur": "0.00",
+      "quarterly_holding_lockup_2027_eur": "0.00"
+    }
+  },
+  {
+    "id": "V14_fertiliser_npk_2027_unverified",
+    "description": "NPK blends 2027 unverified (+1% markup), Morocco, 12,000 t",
+    "input": {
+      "preset_id": "fertiliser-npk",
+      "sector": "fertilisers",
+      "year": 2027,
+      "tonnes": 12000,
+      "origin": "Morocco",
+      "verified_status": false,
+      "verified_see": 0.78,
+      "default_intensity": 1.69,
+      "benchmark_tco2e_per_t": 0.434,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": true,
+      "fa_factor": 0.95,
+      "markup_rate": 0.01,
+      "see_effective": 1.7069,
+      "fad": 0.4123,
+      "chargeable_emissions_per_tonne": 1.2946,
+      "certificates": 15535.2,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "1278857.66",
+      "verified_bill_eur": "363228.77",
+      "unverified_bill_eur": "1278857.66",
+      "unverified_default_penalty_eur": "915628.89",
+      "quarterly_holding_lockup_2027_eur": "159857.21"
+    }
+  },
+  {
+    "id": "V15_shared_funding_counterfactual_steel_2027_2030",
+    "description": "Shared buyer funding counterfactual: Steel HRC BF-BOF, 10,000 t, 15% buyer share, EUR 110/tCO2e levelized cost x 10-year horizon, -25% SEE, 2027-2034 window",
+    "input": {
+      "preset_id": "steel-hrc-bf-bof",
+      "sector": "iron-steel",
+      "year": 2027,
+      "tonnes": 10000,
+      "origin": "China",
+      "verified_status": true,
+      "verified_see": 2.1,
+      "default_intensity": 4.049,
+      "benchmark_tco2e_per_t": 1.37,
+      "origin_carbon_price_eur": 0,
+      "ets_price_eur": 82.32,
+      "counterfactual": {
+        "buyer_share_pct": 15,
+        "abatement_cost_eur_per_tco2e": 110,
+        "intensity_reduction_pct": 25,
+        "start_year": 2027
+      }
+    },
+    "expected": {
+      "exempt": false,
+      "indirect_emissions_in_scope": false,
+      "fa_factor": 0.95,
+      "markup_rate": 0.2,
+      "see_effective": 2.1,
+      "fad": 1.3015,
+      "chargeable_emissions_per_tonne": 0.7985,
+      "certificates": 7985,
+      "net_price_per_cert_eur": "82.32",
+      "bill_eur": "657325.20",
+      "verified_bill_eur": "657325.20",
+      "unverified_bill_eur": "2928369.36",
+      "unverified_default_penalty_eur": "2271044.16",
+      "quarterly_holding_lockup_2027_eur": "82165.65",
+      "counterfactual": {
+        "start_year": 2027,
+        "end_year": 2034,
+        "asset_horizon_years": 10,
+        "upfront_capex_per_annual_tco2e_eur": "1100.00",
+        "solo_simple_payback_years": 89.08,
+        "shared_simple_payback_years": 13.36,
+        "plant_annual_tonnes": "66666.67",
+        "delta_see_per_tonne": 0.525,
+        "reduced_see_per_tonne": 1.575,
+        "solo_buyer_cost_eur": "38500000.00",
+        "shared_buyer_cost_eur": "5775000.00",
+        "total_window_saving_eur": "3457440.00",
+        "solo_break_even_year": null,
+        "shared_break_even_year": null,
+        "solo_payback_years": null,
+        "shared_payback_years": null,
+        "yearly": [
+          {
+            "year": 2027,
+            "baseline_bill_eur": "657325.20",
+            "reduced_bill_eur": "225145.20",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "432180.00"
+          },
+          {
+            "year": 2028,
+            "baseline_bill_eur": "713714.40",
+            "reduced_bill_eur": "281534.40",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "864360.00"
+          },
+          {
+            "year": 2029,
+            "baseline_bill_eur": "854687.40",
+            "reduced_bill_eur": "422507.40",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "1296540.00"
+          },
+          {
+            "year": 2030,
+            "baseline_bill_eur": "1147911.24",
+            "reduced_bill_eur": "715731.24",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "1728720.00"
+          },
+          {
+            "year": 2031,
+            "baseline_bill_eur": "1288884.24",
+            "reduced_bill_eur": "856704.24",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "2160900.00"
+          },
+          {
+            "year": 2032,
+            "baseline_bill_eur": "1429857.24",
+            "reduced_bill_eur": "997677.24",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "2593080.00"
+          },
+          {
+            "year": 2033,
+            "baseline_bill_eur": "1570830.24",
+            "reduced_bill_eur": "1138650.24",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "3025260.00"
+          },
+          {
+            "year": 2034,
+            "baseline_bill_eur": "1728720.00",
+            "reduced_bill_eur": "1296540.00",
+            "annual_saving_eur": "432180.00",
+            "cumulative_saving_eur": "3457440.00"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,2602 @@
+[
+  {
+    "cn_code": "2507008080",
+    "product_name": "Calcined clay",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.21,
+    "indirect_default_tco2e_t": 0.07,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 0.308,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "2523100010",
+    "product_name": "White clinker",
+    "production_route": "White clinker route (B)",
+    "direct_default_tco2e_t": 1.32,
+    "indirect_default_tco2e_t": 0.06,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.507,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "2523100090",
+    "product_name": "Other clinker including grey clinker",
+    "production_route": "Grey clinker route (A)",
+    "direct_default_tco2e_t": 1.37,
+    "indirect_default_tco2e_t": 0.05,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "25232100",
+    "product_name": "White Portland cement",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.3,
+    "indirect_default_tco2e_t": 0.14,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.595,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "25232900",
+    "product_name": "Grey Portland cement",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.36,
+    "indirect_default_tco2e_t": 0.08,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.584,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "25233000",
+    "product_name": "Aluminous cement",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.89,
+    "indirect_default_tco2e_t": 0.14,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 2.233,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "2523900010",
+    "product_name": "White hydraulic cement",
+    "production_route": "White clinker route (B)",
+    "direct_default_tco2e_t": 1.31,
+    "indirect_default_tco2e_t": 0.18,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.639,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "2523900090",
+    "product_name": "Other hydraulic cements including grey hydraulic cements",
+    "production_route": "Grey clinker route (A)",
+    "direct_default_tco2e_t": 1.28,
+    "indirect_default_tco2e_t": 0.09,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.507,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "28080000",
+    "product_name": "Nitric acid; sulphonitric acids",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.77,
+    "indirect_default_tco2e_t": 0.04,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.8381,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "28141000",
+    "product_name": "Anhydrous ammonia",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.97,
+    "indirect_default_tco2e_t": 0.15,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 3.1613,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "28142000",
+    "product_name": "Ammonia in aqueous solution",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.91,
+    "indirect_default_tco2e_t": 0.05,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.9696,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "28342100",
+    "product_name": "Nitrate of potassium",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.26,
+    "indirect_default_tco2e_t": 0.07,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.3533,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31021012",
+    "product_name": "Urea in aqueous solution, containing >45% nitrogen in relation to the weight of the dry product and containing =>31,8 % but <=33,2 % by weight of urea (excl. that in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.86,
+    "indirect_default_tco2e_t": 0.04,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.909,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31021015",
+    "product_name": "Urea in aqueous solution, containing >45% nitrogen in relation to the weight of the dry product and containing >33,2 % but <=55% by weight of urea (excl. that in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.43,
+    "indirect_default_tco2e_t": 0.04,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.4847,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31021019",
+    "product_name": "Urea, whether or not in aqueous solution, containing >45% nitrogen in relation to the weight of the dry product (excl. that in tablets or similar forms, or in packages with a gross weight of <= 10 kg, or in aqueous solution containing =>31,8 % but <=55% by weight of urea)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.6,
+    "indirect_default_tco2e_t": 0.12,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.7472,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31021090",
+    "product_name": "Urea, whether or not in aqueous solution, containing <= 45 % by weight of nitrogen on the dry anhydrous product (excl. goods of this chapter in tablets or similar forms or in packages of a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.54,
+    "indirect_default_tco2e_t": 0.12,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.6866,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31022100",
+    "product_name": "Ammonium sulphate (excl. that in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.87,
+    "indirect_default_tco2e_t": 0.1,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.9797,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31022900",
+    "product_name": "Double salts and mixtures of ammonium sulphate and ammonium nitrate",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.51,
+    "indirect_default_tco2e_t": 0.11,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.6362,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31023010",
+    "product_name": "Ammonium nitrate in aqueous solution (excl. that in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.71,
+    "indirect_default_tco2e_t": 0.08,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.8079,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31023090",
+    "product_name": "Ammonium nitrate (excl. that in aqueous solution, in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.64,
+    "indirect_default_tco2e_t": 0.11,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.7775,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31024010",
+    "product_name": "Mixtures of ammonium nitrate with calcium carbonate or other inorganic non-fertilising substances, for use as fertilisers, containing <= 28 % nitrogen by weight (excl. those in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.26,
+    "indirect_default_tco2e_t": 0.1,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.3836,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31024090",
+    "product_name": "Mixtures of ammonium nitrate with calcium carbonate or other inorganic non-fertilising substances, for use as fertilisers, containing > 28 % nitrogen by weight (excl. those in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.26,
+    "indirect_default_tco2e_t": 0.1,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.3836,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31025000",
+    "product_name": "Sodium nitrate (excl. that in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.32,
+    "indirect_default_tco2e_t": 0.07,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 4.4339,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31026000",
+    "product_name": "Double salts and mixtures of calcium nitrate and ammonium nitrate (excl. those in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.21,
+    "indirect_default_tco2e_t": 0.1,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.3331,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31028000",
+    "product_name": "Mixtures of urea and ammonium nitrate in aqueous or ammoniacal solution (excl. those in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.85,
+    "indirect_default_tco2e_t": 0.1,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.9796,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31029000",
+    "product_name": "Mineral or chemical nitrogen fertilisers (excl. urea; ammonium sulphate; ammonium nitrate; sodium nitrate; double salts and mixtures of ammonium nitrate with ammonium sulphate or calcium; mixtures of urea and ammonium nitrate in aqueous or ammoniacal solution; mixtures of ammonium nitrate and calcium carbonate or other non-fertilising inorganic elements; in tablets or similar in packages <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.16,
+    "indirect_default_tco2e_t": 0.11,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 2.3028,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31051000",
+    "product_name": "Mineral or chemical fertilisers of animal or vegetable origin, in tablets or similar forms, or in packages with a gross weight of <= 10 kg",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.9,
+    "indirect_default_tco2e_t": 0.1,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.01,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31052010",
+    "product_name": "Mineral or chemical fertilisers containing phosphorus and potassium, with a nitrogen content > 10 % by weight on the dry anhydrous product (excl. those in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.1,
+    "indirect_default_tco2e_t": 0.12,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.2423,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31052090",
+    "product_name": "Mineral or chemical fertilisers containing nitrogen, phosphorus and potassium, with a nitrogen content <= 10 % by weight on the dry anhydrous product (excl. those in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.75,
+    "indirect_default_tco2e_t": 0.09,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.8484,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31053000",
+    "product_name": "Diammonium hydrogenorthophosphate \"diammonium phosphate\" (excl. that in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.71,
+    "indirect_default_tco2e_t": 0.08,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.7878,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31054000",
+    "product_name": "Ammonium dihydrogenorthophosphate \"monoammonium phosphate\", whether or not mixed with diammonium hydrogenorthophosphate \"diammonium phosphate\" (excl. that in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.45,
+    "indirect_default_tco2e_t": 0.06,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.5151,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31055100",
+    "product_name": "Other mineral or chemical fertilisers containing the two fertilising elements nitrogen and phosphorus (nitrates and phosphates)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.52,
+    "indirect_default_tco2e_t": 0.15,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.6766,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31055900",
+    "product_name": "Other mineral or chemical fertilisers containing the two fertilising elements nitrogen and phosphorus (excl. nitrates and phosphates)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.8,
+    "indirect_default_tco2e_t": 0.13,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.9393,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31059020",
+    "product_name": "Mineral or chemical fertilisers containing the two fertilising elements nitrogen and potassium, or one principal fertilising substance only, incl. mixtures of animal or vegetable fertilisers with chemical or mineral fertilisers, containing > 10 % nitrogen by weight (excl. in tablets or similar forms, or in packages with a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.5,
+    "indirect_default_tco2e_t": 0.08,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 1.5857,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "31059080",
+    "product_name": "Mineral or chemical fertilisers containing the two fertilising elements nitrogen and potassium, or one main fertilising element, incl. mixtures of animal or vegetable fertilisers with chemical or mineral fertilisers, not containing nitrogen or with a nitrogen content, by weight, of <= 10 % (excl. in tablets or similar forms or in packages of a gross weight of <= 10 kg)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.76,
+    "indirect_default_tco2e_t": 0.06,
+    "markup_pct": 1.0,
+    "effective_default_tco2e_t": 0.8282,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "28041000",
+    "product_name": "Hydrogen",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 17.74,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 19.514,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "720241",
+    "product_name": "Ferro-chromium, containing by weight > 4 % of carbon",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.35,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 2.585,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7601",
+    "product_name": "Unwrought aluminium",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 2.203,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 2.4233,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7603",
+    "product_name": "Aluminium powders and flakes",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 2.945,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.2395,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76041010",
+    "product_name": "Bars and rods",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.233,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5563,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76041090",
+    "product_name": "Profiles",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.251,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5761,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76042100",
+    "product_name": "Hollow profiles",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.251,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5761,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76042910",
+    "product_name": "Bars and rods",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.233,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5563,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76042990",
+    "product_name": "Profiles",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.251,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5761,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7605",
+    "product_name": "Aluminium wire",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.184,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5024,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7606",
+    "product_name": "Aluminium plates, sheets and strip, of a thickness exceeding 0,2 mm",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.717,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.0887,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7607",
+    "product_name": "Aluminium foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0,2 mm",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.893,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.2823,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7608",
+    "product_name": "Aluminium tubes and pipes",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.22,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.542,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76090000",
+    "product_name": "Aluminium tube or pipe fittings (for example, couplings, elbows, sleeves)",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.322,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.6542,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76101000",
+    "product_name": "Doors, windows and their frames and thresholds for doors",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.212,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5332,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "761090",
+    "product_name": "Other",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.212,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5332,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76109010",
+    "product_name": "Bridges and bridge-sections, towers and lattice masts",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.212,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5332,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76109090",
+    "product_name": "Other",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.212,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.5332,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76110000",
+    "product_name": "Aluminium reservoirs, tanks, vats and similar containers, for any material (other than compressed or liquefied gas), of a capacity exceeding 300 litres, whether or not lined or heat-insulated, but not fitted with mechanical or thermal equipment",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 4.037,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4407,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7612",
+    "product_name": "Aluminium casks, drums, cans, boxes and similar containers (including rigid or collapsible tubular containers), for any material (other than compressed or liquefied gas), of a capacity not exceeding 300 litres, whether or not lined or heat-insulated, but not fitted with mechanical or thermal equipment",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.944,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3384,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76130000",
+    "product_name": "Aluminium containers for compressed or liquefied gas",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 4.037,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4407,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7614",
+    "product_name": "Stranded wire, cables, plaited bands and the like, of aluminium, not electrically insulated",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.297,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.6267,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76161000",
+    "product_name": "Nails, tacks, staples (other than those of heading 8305), screws, bolts, nuts, screw hooks, rivets, cotters, cotter pins, washers and similar articles",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.891,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.2801,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76169100",
+    "product_name": "Cloth, grill, netting and fencing, of aluminium wire",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.891,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.2801,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76169910",
+    "product_name": "Cast",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 2.953,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.2483,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "76169990",
+    "product_name": "Other",
+    "production_route": "Primary aluminium route (K)",
+    "direct_default_tco2e_t": 3.891,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.2801,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "26011200",
+    "product_name": "Agglomerated iron ores and concentrates (excl. roasted iron pyrites)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 0.617,
+    "indirect_default_tco2e_t": 0.07,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 0.7546,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7201",
+    "product_name": "Pig iron and spiegeleisen, in pigs, blocks or other primary forms",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 3.48,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.828,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "720211",
+    "product_name": "Ferro-manganese, containing by weight > 2 % of carbon",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.69,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.859,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "720219",
+    "product_name": "Ferro-manganese, containing by weight <= 2 % carbon",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.59,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.149,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "720249",
+    "product_name": "Ferro-chromium, containing by weight <= 4 % of carbon",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 2.87,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 3.157,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72026000",
+    "product_name": "Ferro-nickel",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.014,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4154,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7203",
+    "product_name": "Ferrous products obtained by direct reduction of iron ore and other spongy ferrous products, in lumps, pellets or similar forms; iron having a minimum purity by weight of 99,94 %, in lumps, pellets or similar forms",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 1.325,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 1.4575,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7205",
+    "product_name": "Granules and powders of pig iron, spiegeleisen, iron or steel (excl. granules and powders of ferro-alloys, turnings and filings of iron or steel, radioactive iron powders \"isotopes\" and certain low-calibre, substandard balls for ballbearings)",
+    "production_route": "(C)/(F)",
+    "direct_default_tco2e_t": 3.715,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.0865,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72061000",
+    "product_name": "Ingots, of iron and non-alloy steel (excl. remelted scrap ingots, continuous cast products, iron of heading 7203)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.75,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.125,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72069000",
+    "product_name": "Iron and non-alloy steel, in puddled bars or other primary forms (excl. ingots, remelted scrap ingots, continuous cast products, iron of heading 7203)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.75,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.125,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071111",
+    "product_name": "Semi-finished products, of non-alloy free-cutting steel, containing by weight < 0,25 % carbon, of square or rectangular cross-section, the width < twice the thickness, rolled or obtained by continuous casting",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071114",
+    "product_name": "Semi-finished products, of iron or non-alloy steel, containing by weight < 0,25 % carbon, of square or rectangular cross-section, the width < twice the thickness of <= 130 mm, rolled or obtained by continuous casting (excl. free-cutting steel)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071116",
+    "product_name": "Semi-finished products, of iron or non-alloy steel, containing by weight < 0,25 % carbon, of square or rectangular cross-section, the width < twice the thickness of > 130 mm, rolled or obtained by continuous casting (excl. free-cutting steel)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071190",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight < 0,25 % carbon, of rectangular cross-section, the width < twice the thickness, forged",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071210",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight < 0,25 of carbon, of rectangular \"other than square\" cross-section, the width measuring >= twice the thickness, rolled or obtained by continuous casting",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071290",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight < 0,25 % carbon, of rectangular \"other than square\" cross-section, the width >= twice the thickness, forged",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071912",
+    "product_name": "Semi-finished products, of iron or non-alloy steel, containing by weight < 0,25 % carbon, of circular or polygonal cross-section, rolled or obtained by continuous casting",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071919",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight < 0,25 % carbon, of circular or polygonal cross-section, forged",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72071980",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight < 0,25 % carbon (excl. semi-products, of square, rectangular, circular or polygonal cross-section)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072011",
+    "product_name": "Semi-finished products, of non-alloy free-cutting steel, containing by weight >= 0,25 % carbon, of square or rectangular cross-section, the width < twice the thickness, rolled or obtained by continuous casting",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072015",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,25 % but < 0,6 % carbon, of square or rectangular cross-section, the width < twice the thickness, rolled or obtained by continuous casting (excl. free-cutting steel)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072017",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,6 % carbon, of square or rectangular cross-section, the width < twice the thickness, rolled or obtained by continuous casting (excl. free-cutting steel)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072019",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,25 % carbon, of square or rectangular cross-section, the width < twice the thickness, forged",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072032",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,25 of carbon, of rectangular \"other than square\" cross-section, the width measuring >= twice the thickness, rolled or obtained by continuous casting",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072039",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,25 % carbon, of rectangular \"other than square\" cross-section and the width >= twice the thickness, forged",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072052",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,25 % carbon, of circular or polygonal cross-section, rolled or obtained by continuous casting",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072059",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,6 % carbon, of circular or polygonal cross-section, forged",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72072080",
+    "product_name": "Semi-finished products of iron or non-alloy steel, containing by weight >= 0,25 % carbon (excl. those of square, rectangular, circular or polygonal cross-section)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7208",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width >= 600 mm, hot-rolled, not clad, plated or coated",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.049,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4539,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7209",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width of >= 600 mm, cold-rolled \"cold-reduced\", not clad, plated or coated",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.101,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5111,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7210",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width >= 600 mm, hot-rolled or cold-rolled \"cold-reduced\", clad, plated or coated",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.101,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5111,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72111300",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, simply hot-rolled on four faces or in a closed box pass, not clad, plated or coated, of a width of > 150 mm but < 600 mm and a thickness of >= 4 mm, not in coils, without patterns in relief, commonly known as \"wide flats\"",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.049,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4539,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72111400",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width < 600 mm, not further worked than hot-rolled, not clad, plated or coated, of a thickness of >= 4,75 mm (excl. \"wide flats\")",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.049,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4539,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72111900",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width < 600 mm, simply hot-rolled, not clad, plated or coated, of a thickness < 4,75 mm (excl. \"wide flats\")",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.049,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4539,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721123",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width of < 600 mm, simply cold-rolled \"cold-reduced\", not clad, plated or coated, containing by weight < 0,25 % of carbon",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.101,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5111,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72112900",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width of < 600 mm, simply cold-rolled \"cold-reduced\", not clad, plated or coated, containing by weight >= 0,25 % of carbon",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.101,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5111,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721190",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width of < 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and further worked, but not clad, plated or coated",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.101,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5111,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7212",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, of a width of < 600 mm, hot-rolled or cold-rolled \"cold-reduced\", clad, plated or coated",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.101,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5111,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7213",
+    "product_name": "Bars and rods of iron or non-alloy steel, hot-rolled, in irregularly wound coils",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72141000",
+    "product_name": "Bars and rods, of iron or non-alloy steel, not further worked than forged (excl. in irregularly wound coils)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72142000",
+    "product_name": "Bars and rods, of iron or non-alloy steel, with indentations, ribs, groves or other deformations produced during the rolling process",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72143000",
+    "product_name": "Bars and rods, of non-alloy free-cutting steel, not further worked than hot-rolled, hot-drawn or hot-extruded (excl. containing indentations, ribs, grooves or other deformations produced during the rolling process or twisted after rolling)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721491",
+    "product_name": "Bars and rods, of iron or non-alloy steel, not further worked than hot-rolled, hot-drawn or hot-extruded, of rectangular \"other than square\" cross-section (excl. containing indentations, ribs, grooves or other deformations produced during the rolling process, bars and rods twisted after rolling and free-cutting steel)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721499",
+    "product_name": "Bars and rods, of iron or non-alloy steel, only hot-rolled, only hot-drawn or only hot-extruded (excl. of rectangular [other than square] cross-section and those containing indentations, ribs, grooves or other deformations produced during the rolling process, and of non-alloy free-cutting steel)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7215",
+    "product_name": "Bars and rods, of iron or non-alloy steel, cold-formed or cold-finished, whether or not further worked, or hot-formed and further worked, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7216",
+    "product_name": "Angles, shapes and sections of iron or non-alloy steel, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721710",
+    "product_name": "Wire of iron or non-alloy steel, in coils, not plated or coated, whether or not polished (excl. bars and rods)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721720",
+    "product_name": "Wire of iron or non-alloy steel, in coils, plated or coated with zinc (excl. bars and rods)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721730",
+    "product_name": "Wire of iron or non-alloy steel, in coils, plated or coated with base metals (excl. plated or coated with zinc, and bars and rods)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721790",
+    "product_name": "Wire of iron or non-alloy steel, in coils, plated or coated (excl. plated or coated with base metals, and bars and rods)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.996,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3956,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72181000",
+    "product_name": "Steel, stainless, in ingots and other primary forms (excl. waste and scrap in ingot form, and products obtained by continuous casting)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.006,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.5066,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721891",
+    "product_name": "Semi-finished products of stainless steel, of rectangular \"other than square\" cross-section",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72189911",
+    "product_name": "Semi-finished products of stainless steel, of square cross-section, rolled or obtained by continuous casting",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72189919",
+    "product_name": "Semi-finished products of stainless steel, of square cross-section, forged",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.006,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.5066,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72189920",
+    "product_name": "Semi-finished products of stainless steel, of circular cross-section or of cross-section other than square or rectangular, rolled or obtained by continuous casting",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72189980",
+    "product_name": "Semi-finished products of stainless steel, forged (excl. products of square or rectangular cross-section)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.006,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.5066,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72191100",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, in coils, of a thickness of > 10 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721912",
+    "product_name": "Flat-rolled products of stainless steel, of a width of>= 600 mm, not further worked than hot-rolled, in coils, of a thickness of >= 4,7 mm and <= 10 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721913",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, in coils, of a thickness of >= 3 mm and < 4,75 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721914",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, in coils, of a thickness of < 3 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721921",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, not in coils, of a thickness of > 10 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721922",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, not in coils, of a thickness of >= 4,75 mm and <= 10 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72192300",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, not in coils, of a thickness of >= 3 mm and < 4,75 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72192400",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than hot-rolled, not in coils, of a thickness of < 3 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72193100",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than cold-rolled \"cold-reduced\", of a thickness of >= 4,75 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721932",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than cold-rolled \"cold-reduced\", of a thickness of >= 3 mm but < 4,75 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721933",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than cold-rolled \"cold-reduced\", of a thickness of > 1 mm but < 3 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721934",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than cold-rolled \"cold-reduced\", of a thickness of >= 0,5 mm but <= 1 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721935",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, not further worked than cold-rolled \"cold-reduced\", of a thickness of < 0,5 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "721990",
+    "product_name": "Flat-rolled products of stainless steel, of a width of >= 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and further worked",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72201100",
+    "product_name": "Flat-rolled products of stainless steel, of a width of < 600 mm, not further worked than hot-rolled, of a thickness of >= 4,75 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72201200",
+    "product_name": "Flat-rolled products of stainless steel, of a width of < 600 mm, not further worked than hot-rolled, of a thickness of < 4,75 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.94,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.434,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722020",
+    "product_name": "Flat-rolled products of stainless steel, of a width of < 600 mm, not further worked than cold-rolled \"cold-reduced\"",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722090",
+    "product_name": "Flat-rolled products of stainless steel, of a width of < 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and further worked",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.02,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.522,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7221",
+    "product_name": "Bars and rods of stainless steel, hot-rolled, in irregularly wound coils",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.82,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.302,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722211",
+    "product_name": "Bars and rods of stainless steel, only hot-rolled, only hot-drawn or only hot-extruded, of circular cross-section",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.82,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.302,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722219",
+    "product_name": "Bars and rods of stainless steel, only hot-rolled, only hot-drawn or only extruded (excl. of circular cross-section)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.82,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.302,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722220",
+    "product_name": "Other bars and rods of stainless steel, not further worked than cold-formed or cold-finished",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.82,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.302,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722230",
+    "product_name": "Other bars and rods of stainless steel, cold-formed or cold-finished and further worked, or not further worked than forged, or forged, or hot-formed by other means and further worked, n.e.s.",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.006,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.5066,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722240",
+    "product_name": "Angles, shapes and sections of stainless steel, n.e.s.",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.82,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.302,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722300",
+    "product_name": "Wire of stainless steel, in coils (excl. bars and rods)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.82,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.302,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722410",
+    "product_name": "Steel, alloy, other than stainless, in ingots or other primary forms (excl. waste and scrap in ingot form, and products obtained by continuous casting)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.589,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1479,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249002",
+    "product_name": "Semi-finished products of tool steel",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249003",
+    "product_name": "Semi-finished products of high-speed steel, of square or rectangular cross-section, hot-rolled or obtained by continuous casting the width measuring < twice the thickness",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249005",
+    "product_name": "Semi-finished products of steel containing by weight <= 0,7 % of carbon, 0,5 % to 1,2 % of manganese, 0,6 % to 2,3 % of silicon, or of steel containing by weight >= 0,0008 % of boron with any other element < the minimum content referred to in Note 1 f to chapter 72, of square or rectangular cross-section, hot rolled or obtained by continuous casting, the width measuring < twice the thickness",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249007",
+    "product_name": "Semi-finished products of alloy steel other than stainless steel, of square or rectangular cross-section, hot-rolled or obtained by continuous casting, the width measuring < twice the thickness (excl. of tool steel, high-speed steel and articles of subheading 7224.90.05)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249014",
+    "product_name": "Semi-finished products of alloy steel other than stainless steel, of square or rectangular cross-section, hot-rolled or obtained by continuous casting, the width measuring >= twice the thickness (excl. of tool steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249018",
+    "product_name": "Semi-finished products of alloy steel other than stainless steel, of square or rectangular cross-section, forged (excl. of tool steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.589,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1479,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249031",
+    "product_name": "Semi-finished products of steel containing by weight 0,9 % to 1,15 % carbon, 0,5 % to 2 % of chromium and, if present, <= 0,5 % of molybdenum, cut into shapes other than square or rectangular, hot-rolled or obtained by continuous casting",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249038",
+    "product_name": "Semi-finished products of alloy steel, other than stainless steel, cut into shapes other than square or rectangular, hot-rolled or obtained by continuous casting (excl. of tool steel and products containing by weight 0,9 % to 1,15 % of carbon, 0,5 % to 2 % of chromium and, if present, <= 0,5 % of molybdenum)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72249090",
+    "product_name": "Semi-finished products of alloy steel, other than stainless steel, forged (excl. of tool steel and products of square or rectangular, circular or polygamol cross-section)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.589,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1479,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72251100",
+    "product_name": "Flat-rolled products of silicon-electrical steel, of a width of >= 600 mm, grain-oriented",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 7.1,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 7.81,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72251910",
+    "product_name": "Flat-rolled products of silicon-electrical steel, of a width of >= 600 mm, hot-rolled",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72251990",
+    "product_name": "Flat-rolled products of silicon-electrical steel, of a width of >= 600 mm, cold-rolled \"cold-reduced\", non-grain-oriented",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722530",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of >= 600 mm, not further worked than hot-rolled, in coils (excl. products of silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722540",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of >= 600 mm, not further worked than hot-rolled, not in coils (excl. products of silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722550",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of >= 600 mm, not further worked than cold-rolled \"cold-reduced\" (excl. products of silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72259100",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of >= 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and electrolytically plated or coated with zinc (excl. products of silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72259200",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of >= 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and plated or coated with zinc (excl. electrolytically plated or coated and products of silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72259900",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of >= 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and further worked (excl. plated or coated with zinc and products of silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72261100",
+    "product_name": "Flat-rolled products of silicon-electrical steel, of a width of < 600 mm, hot-rolled or cold-rolled \"cold-reduced\", grain-oriented",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 7.1,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 7.81,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72261910",
+    "product_name": "Flat-rolled products of silicon-electrical steel, of a width of < 600 mm, not further worked than hot-rolled",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72261980",
+    "product_name": "Flat-rolled products of silicon-electrical steel, of a width of < 600 mm, cold-rolled \"cold-reduced\", whether or not further worked, or hot-rolled and further worked, non-grain-oriented",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72262000",
+    "product_name": "Flat-rolled products of high-speed steel, of a width of <= 600 mm, hot-rolled or cold-rolled \"cold-reduced\"",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722691",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of < 600 mm, not further worked than hot-rolled (excl. products of high-speed steel or silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.5,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.05,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72269200",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of < 600 mm, not further worked than cold-rolled \"cold-reduced\" (excl. products of high-speed steel or silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.59,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.149,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722699",
+    "product_name": "Flat-rolled products of alloy steel other than stainless, of a width of < 600 mm, hot-rolled or cold-rolled \"cold-reduced\" and further worked (excl. products of high-speed steel or silicon-electrical steel)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.588,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1468,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7227",
+    "product_name": "Bars and rods of alloy steel other than stainless, hot-rolled, in irregularly wound coils",
+    "production_route": "(C)/(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72281020",
+    "product_name": "Bars and rods of high-speed steel, not further worked than hot-rolled, hot-drawn or extruded, and hot-rolled, hot-drawn or extruded, not further worked than clad (excl. semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72281050",
+    "product_name": "Bars and rods of high-speed steel, forged (excl. semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.589,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1479,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72281090",
+    "product_name": "Bars and rods of high-speed steel, not further worked than cold-formed or cold-finished, whether or not further worked, or hot-formed and further worked (excl. forged products, semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722820",
+    "product_name": "Bars and rods of silico-manganese steel (excl. semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722830",
+    "product_name": "Bars and rods of alloy steel other than stainless, not further worked than hot-rolled, hot-drawn or extruded (excl. products of high-speed steel or silico-manganese steel, semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(C)/(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722840",
+    "product_name": "Bars and rods of alloy steel other than stainless, not further worked than forged (excl. products of high-speed steel or silico-manganese steel, semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.589,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.1479,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722850",
+    "product_name": "Bars and rods of alloy steel other than stainless, not further worked than cold-formed or cold-finished (excl. products of high-speed steel or silico-manganese steel, semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(C)/(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722860",
+    "product_name": "Bars and rods of alloy steel other than stainless, cold-formed or cold-finished and further worked or hot-formed and further worked, n.e.s. (excl. products of high-speed steel or silico-manganese steel, semi-finished products, flat-rolled products and hot-rolled bars and rods in irregularly wound coils)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "722870",
+    "product_name": "Angles, shapes and sections of alloy steel other than stainless, n.e.s.",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "72288000",
+    "product_name": "Hollow drill bars and rods, of alloy or non-alloy steel",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7229",
+    "product_name": "Wire of alloy steel other than stainless, in coils (excl. bars and rods)",
+    "production_route": "(C)/(F)",
+    "direct_default_tco2e_t": 5.4,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.94,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7301",
+    "product_name": "Sheet piling of iron or steel, whether or not drilled, punched or made from assembled elements; welded angles, shapes and sections, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.063,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4693,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7302",
+    "product_name": "Railway or tramway track construction material of iron or steel, the following : rails, check-rails and rack rails, switch blades, crossing frogs, point rods and other crossing pieces, sleepers \"cross-ties\", fish-plates, chairs, chair wedges, sole plates \"base plates\", rail clips, bedplates, ties and other material specialised for jointing or fixing rails",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.887,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.3757,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730300",
+    "product_name": "Tubes, pipes and hollow profiles, of cast iron",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.15,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.565,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73041100",
+    "product_name": "Line pipe of a kind used for oil or gas pipelines, seamless, of stainless steel",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.184,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.7024,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730419",
+    "product_name": "Line pipe of a kind used for oil or gas pipelines, seamless, of iron or steel (excl. products of stainless steel or of cast iron)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.981,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3791,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73042200",
+    "product_name": "Drill pipe, seamless, of stainless steel, of a kind used in drilling for oil or gas",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.184,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.7024,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73042300",
+    "product_name": "Drill pipe, seamless, of a kind used in drilling for oil or gas, of iron or steel (excl. products of stainless steel or of cast iron)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.981,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3791,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73042400",
+    "product_name": "Casing and tubing, seamless, of a kind used for drilling for oil or gas, of stainless steel",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.184,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.7024,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730429",
+    "product_name": "Casing and tubing, seamless, of iron or steel, of a kind used in drilling for oil or gas (excl. products of cast iron)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.981,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3791,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730431",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, cold-drawn or cold-rolled \"cold-reduced\" (excl. cast iron products and line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used for drilling for oil or gas)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.981,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3791,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730439",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, not cold-drawn or cold-rolled \"cold-reduced\" (excl. cast iron products, line pipe of a kind used for oil or gas pipelines, casing and tubing of a kind used for drilling for oil or gas)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.981,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3791,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73044100",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of circular cross-section, of stainless steel, cold-drawn or cold-rolled \"cold-reduced\" (excl. line pipe of a kind used for oil or gas pipelines, casing and tubing of a kind used for drilling for oil or gas)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.184,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.7024,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730449",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of circular cross-section, of stainless steel, not cold-drawn or cold-rolled \"cold-reduced\" (excl. line pipe of a kind used for oil or gas pipelines or of a kind used for drilling for oil or gas)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.184,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.7024,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730451",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of circular cross-section, of alloy steel other than stainless, cold-drawn or cold-rolled \"cold-reduced\" (excl. line pipe of a kind used for oil or gas pipelines, casing and tubing of a kind used for drilling for oil)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 3.878,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.2658,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730459",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of circular cross-section, of alloy steel other than stainless, not cold-drawn or cold-rolled \"cold-reduced\" (excl. line pipe of a kind used for oil or gas pipelines, casing and tubing of a kind used for drilling for oil)",
+    "production_route": "(C)/(F)",
+    "direct_default_tco2e_t": 3.878,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.2658,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73049000",
+    "product_name": "Tubes, pipes and hollow profiles, seamless, of non-circular cross-section, of iron or steel (excl. products of cast iron)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.981,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3791,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7305",
+    "product_name": "Tubes and pipes, having circular cross-sections and an external diameter of > 406,4 mm, of flat-rolled products of iron or steel \"e.g., welded, riveted or similarly closed\"",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.06,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.466,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73061100",
+    "product_name": "Line pipe of a kind used for oil or gas pipelines, welded, of flat-rolled products of stainless steel, of an external diameter of <= 406,4 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.369,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.9059,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73061900",
+    "product_name": "Line pipe of a kind used for oil or gas pipelines, welded, of flat-rolled products of iron or steel, of an external diameter of <= 406,4 mm (excl. products of stainless steel or of cast iron)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73062100",
+    "product_name": "Casing and tubing of a kind used in drilling for oil or gas, welded, of flat-rolled products of stainless steel, of an external diameter of <= 406,4 mm",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.369,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.9059,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73062900",
+    "product_name": "Casing and tubing of a kind used in drilling for oil or gas, welded, of flat-rolled products of iron or steel, of an external diameter of <= 406,4 mm (excl. products of stainless steel or of cast iron)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063012",
+    "product_name": "Precision tubes, welded, of circular cross-section, of iron or non-alloy steel, cold-drawn or cold-rolled \"cold-reduced\"",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063018",
+    "product_name": "Precision tubes, welded, of circular cross-section, of iron or non-alloy steel (excl. cold-drawn or cold-rolled)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.09,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.499,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063041",
+    "product_name": "Threaded or threadable tubes \"gas pipe\", welded, of circular cross-section, of iron or non-alloy steel, plated or coated with zinc",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063049",
+    "product_name": "Threaded or threadable tubes \"gas pipe\", welded, of circular cross-section, of iron or non-alloy steel (excl. products plated or coated with zinc)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063072",
+    "product_name": "Other tubes, pipes and hollow profiles, welded, of circular cross-section, of iron or non-alloy steel, of an external diameter of <= 168,3 mm, plated or coated with zinc (excl. line pipe of a kind used for oil or gas pipelines or casing and tubingof a kind used in drilling for oil or gas)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063077",
+    "product_name": "Other tubes, pipes and hollow profiles, welded, of circular cross-section, of iron or non-alloy steel of an external diameter of <= 168,3 mm (excl. plated or coated with zinc and line pipe of a kind used for oil or gas pipelines, casing and tubing of a kind used in drilling for oil or gas, precision tubes and threaded or threadable tubes \"gas pipe\")",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73063080",
+    "product_name": "Tubes, pipes and hollow profiles, welded, having a circular cross-section, of iron or steel, of an external diameter of > 168,3 mm but <= 406,4 mm (excl. line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas, or precision steel tubes, electrical conduit tubes or threaded or threadable tubes \"gas pipe\")",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73064020",
+    "product_name": "Tubes, pipes and hollow profiles, welded, of circular cross-section, of stainless steel, cold-drawn or cold-rolled \"cold-reduced\" (excl. products having internal and external circular cross-sections and an external diameter of > 406,4 mm, and line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.369,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.9059,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73064080",
+    "product_name": "Tubes, pipes and hollow profiles, welded, of circular cross-section, of stainless steel (excl. products cold-drawn or cold-rolled \"cold-reduced\", tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm, and line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.296,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.8256,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73065021",
+    "product_name": "Precision steel tubes, welded, of circular cross-section, of alloy steel other than stainless, cold-drawn or cold-rolled \"cold-reduced\"",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 4.128,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5408,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73065029",
+    "product_name": "Precision steel tubes, welded, of circular cross-section, of alloy steel other than stainless (excl. cold-drawn or cold-rolled)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 4.056,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4616,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73065080",
+    "product_name": "Tubes, pipes and hollow profiles, welded, of circular cross-section, of alloy steel other than stainless (excl. tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm, and line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas, and precision steel tubes)",
+    "production_route": "(F)",
+    "direct_default_tco2e_t": 4.128,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5408,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73066110",
+    "product_name": "Tubes and pipes and hollow profiles, welded, of square or rectangular cross-section, of stainless steel",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.369,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.9059,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73066192",
+    "product_name": "Tubes and pipes and hollow profiles, welded, of square or rectangular cross-section, of iron or steel other than stainless steel, with a wall thickness of <= 2 mm",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73066199",
+    "product_name": "Tubes and pipes and hollow profiles, welded, of square or rectangular cross-section, of iron or steel other than stainless steel, with a wall thickness of > 2 mm",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73066910",
+    "product_name": "Tubes, pipes and hollow profiles, welded, of non-circular cross-section, of stainless steel (excl. tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm, line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas, and tubes and pipes and hollow profiles of square or rectangular cross-section)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.369,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.9059,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73066990",
+    "product_name": "Tubes, pipes and hollow profiles, welded, of non-circular cross-section, of iron or steel other than stainless steel (excl. tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm, line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas, and tubes and pipes and hollow profiles of square or rectangular cross-section)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73069000",
+    "product_name": "Tubes, pipes and hollow profiles \"e.g., open seam, riveted or similarly closed\", of iron or steel (excl. of cast iron, seamless or welded tubes and pipes and tubes and pipes having internal and external circular cross-sections and an external diameter of > 406,4 mm)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.141,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5551,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730711",
+    "product_name": "Tube or pipe fittings of non-malleable cast iron",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 3.929,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3219,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73071910",
+    "product_name": "Tube or pipe fittings of cast iron (excl. of non-malleable)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 3.929,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3219,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73071990",
+    "product_name": "Cast tube or pipe fittings of steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.053,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4583,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73072100",
+    "product_name": "Flanges of stainless steel (excl. cast products)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.498,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.9478,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730722",
+    "product_name": "Threaded elbows, bends and sleeves of stainless steel (excl. cast products)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.498,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.9478,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730723",
+    "product_name": "Butt welding tube or pipe fittings of stainless steel (excl. cast products)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.498,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.9478,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730729",
+    "product_name": "Tube or pipe fittings of stainless steel (excl. cast products, flanges, threaded elbows, bends and sleeves and butt weldings fittings)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 4.498,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.9478,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73079100",
+    "product_name": "Flanges of iron or steel (excl. cast or stainless products)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.072,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4792,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730792",
+    "product_name": "Threaded elbows, bends and sleeves, of stainless steel (excl. cast or stainless products)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.072,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4792,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730793",
+    "product_name": "Butt welding fittings of iron or steel (excl. cast iron or stainless steel products, and flanges)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.072,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4792,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "730799",
+    "product_name": "Tube or pipe fittings, of iron or steel (excl. cast iron or stainless steel products; flanges; threaded elbows, bends and sleeves; butt welding fittings)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.072,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4792,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7308",
+    "product_name": "Structures and parts of structures \"e.g., bridges and bridge-sections, lock-gates, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns\", of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel (excl. prefabricated buildings of heading 9406)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.064,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.5704,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7309",
+    "product_name": "Reservoirs, tanks, vats and similar containers, of iron or steel, for any material \"other than compressed or liquefied gas\", of a capacity of > 300 l, not fitted with mechanical or thermal equipment, whether or not lined or heat-insulated (excl. containers specifically constructed or equipped for one or more types of transport)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.468,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 6.0148,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "7310",
+    "product_name": "Tanks, casks, drums, cans, boxes and similar containers, of iron or steel, for any material \"other than compressed or liquefied gas\", of a capacity of <= 300 l, not fitted with mechanical or thermal equipment, whether or not lined or heat-insulated, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.228,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.6508,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "731100",
+    "product_name": "Containers of iron or steel, for compressed or liquefied gas (excl. containers specifically constructed or equipped for one or more types of transport)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 5.385,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.9235,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181100",
+    "product_name": "Coach screws of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181210",
+    "product_name": "Wood screws of stainless steel (excl. coach screws)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.119,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.6309,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181290",
+    "product_name": "Wood screws of iron or steel other than stainless (excl. coach screws)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181300",
+    "product_name": "Screw hooks and screw rings, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181410",
+    "product_name": "Self-tapping screws, of stainless steel (excl. wood screws)",
+    "production_route": "Standard / unspecified",
+    "direct_default_tco2e_t": 5.119,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.6309,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181491",
+    "product_name": "Spaced-thread screws of iron or steel other than stainless",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181499",
+    "product_name": "Self-tapping screws of iron or steel other than stainless (excl. spaced-thread screws and wood screws)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "731815",
+    "product_name": "Threaded screws and bolts, of iron or steel, whether or not with their nuts and washers (excl. coach screws and other wood screws, screw hooks and screw rings, self-tapping screws, lag screws, stoppers, plugs and the like, threaded)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.801,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.2811,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "731816",
+    "product_name": "Nuts of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.693,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 5.1623,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73181900",
+    "product_name": "Threaded articles, of iron or steel, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73182100",
+    "product_name": "Spring washers and other lock washers, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73182200",
+    "product_name": "Washers of iron or steel (excl. spring washers and other lock washers)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.322,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.7542,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73182300",
+    "product_name": "Rivets of iron or steel (excl. tubular and bifurcated rivets for particular uses)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.963,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3593,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73182400",
+    "product_name": "Cotters and cotter pins, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73182900",
+    "product_name": "Non-threaded articles, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 3.962,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.3582,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73261100",
+    "product_name": "Grinding balls and similar articles for mills, of iron or steel, forged or stamped, but not further worked",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.08,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.488,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "732619",
+    "product_name": "Articles of iron or steel, forged or stamped, but not further worked, n.e.s. (excl. grinding balls and similar articles for mills)",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.08,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.488,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73262000",
+    "product_name": "Articles of iron or steel wire, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.051,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4561,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269030",
+    "product_name": "Ladders and steps, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.051,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4561,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269040",
+    "product_name": "Pallets and similar platforms for handling goods, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.051,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4561,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269050",
+    "product_name": "Reels for cables, piping and the like, of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.051,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4561,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269060",
+    "product_name": "Ventilators, non-mechanical, guttering, hooks and like articles used in the building industry, n.e.s., of iron or steel",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.051,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.4561,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269092",
+    "product_name": "Articles of iron or steel, open-die forged, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.08,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.488,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269094",
+    "product_name": "Articles of iron or steel, closed-die forged, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.08,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.488,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269096",
+    "product_name": "Sintered articles of iron or steel, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.08,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.488,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  },
+  {
+    "cn_code": "73269098",
+    "product_name": "Articles of iron or steel, n.e.s.",
+    "production_route": "BF-BOF blast furnace route (C)",
+    "direct_default_tco2e_t": 4.151,
+    "indirect_default_tco2e_t": 0.0,
+    "markup_pct": 10.0,
+    "effective_default_tco2e_t": 4.5661,
+    "source_doc": "Implementing Reg (EU) 2026/1740 Annex I (Other countries, 2026 mark-up) | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+  }
+]
