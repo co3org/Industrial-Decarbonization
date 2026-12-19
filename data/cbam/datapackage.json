@@ -1,0 +1,318 @@
+{
+  "profile": "tabular-data-package",
+  "name": "cbam-open-data",
+  "title": "EU CBAM Year 2 Open Dataset (2026 Definitive Period)",
+  "description": "Versioned, machine-readable EU CBAM reference tables (EU ETS auction prices, CBAM benchmarks and phase-out schedule, default values and mark-ups, and non-PII supplier concentration archetypes) with primary EU and EEX source links.",
+  "version": "0.1.0",
+  "created": "2026-12-19",
+  "homepage": "https://github.com/co3org/Industrial-Decarbonization/tree/main/data/cbam",
+  "attribution": "Source: Carbon3 Data Hub, https://carbon3.net/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regulation (EU) 2023/956 (CBAM Regulation)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0956"
+    },
+    {
+      "title": "Regulation (EU) 2025/2083 (CBAM Simplification)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2083"
+    },
+    {
+      "title": "Directive (EU) 2023/959 (EU ETS Directive Amendment, CBAM Factor)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0959"
+    },
+    {
+      "title": "Implementing Regulation (EU) 2025/2548 (CBAM Certificate Price)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2548"
+    },
+    {
+      "title": "Implementing Regulation (EU) 2025/2620 (CBAM Benchmarks and Free Allocation Adjustment)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2620"
+    },
+    {
+      "title": "Implementing Regulation (EU) 2026/1740 (CBAM Default Values and Mark-ups)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+    },
+    {
+      "title": "Implementing Decision (EU) 2026/1862 (Cross-Sectoral Correction Factor 2026-2030)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D1862"
+    },
+    {
+      "title": "European Commission, Price of CBAM Certificates",
+      "path": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en"
+    },
+    {
+      "title": "EEX EU ETS1 Primary Market Auction Reports (2025 and 2026)",
+      "path": "https://public.eex-group.com/eex/eua-auction-report/index.html"
+    }
+  ],
+  "resources": [
+    {
+      "name": "eu_ets_weekly_prices",
+      "path": "data/csv/eu_ets_weekly_prices.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Weekly volume-weighted EU ETS1 primary market auction clearing prices (EEX, 2025-2026) and applicable CBAM reference prices under Implementing Regulation (EU) 2025/2548.",
+      "alternateFormats": [
+        {
+          "format": "json",
+          "path": "data/json/eu_ets_weekly_prices.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "data/parquet/eu_ets_weekly_prices.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "week_start_date",
+            "type": "date",
+            "description": "ISO calendar week Monday date (YYYY-MM-DD)."
+          },
+          {
+            "name": "week_end_date",
+            "type": "date",
+            "description": "ISO calendar week Sunday date (YYYY-MM-DD)."
+          },
+          {
+            "name": "auction_platform",
+            "type": "string",
+            "description": "Primary EU ETS auction platform (EEX)."
+          },
+          {
+            "name": "weighted_avg_eur_tco2",
+            "type": "number",
+            "description": "Volume-weighted average clearing price of successful EU ETS1 auctions in the week (EUR/tCO2)."
+          },
+          {
+            "name": "cbam_reference_price_eur",
+            "type": "number",
+            "description": "Applicable CBAM certificate reference price (EUR/tCO2). Null in 2025 (transitional period); official EC quarterly average in Q1-Q3 2026; provisional EEX Q4 2026 average (85.49) pending EC publication on 4 Jan 2027."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Primary EEX auction report download URL."
+          }
+        ]
+      }
+    },
+    {
+      "name": "cbam_benchmarks_and_phaseout",
+      "path": "data/csv/cbam_benchmarks_and_phaseout.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Official CBAM default benchmarks (Implementing Regulation (EU) 2025/2620 Annex point 5.3 Column B) and free allocation phase-out schedule (Directive (EU) 2023/959, 2026-2034).",
+      "alternateFormats": [
+        {
+          "format": "json",
+          "path": "data/json/cbam_benchmarks_and_phaseout.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "data/parquet/cbam_benchmarks_and_phaseout.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "CBAM sector (cement, iron-steel, aluminium, fertilisers, hydrogen)."
+          },
+          {
+            "name": "cn_code_group",
+            "type": "string",
+            "description": "CN code and route indicator tag where applicable."
+          },
+          {
+            "name": "product_name",
+            "type": "string",
+            "description": "Plain-English product group description."
+          },
+          {
+            "name": "eu_ets_benchmark_tco2e_per_t",
+            "type": "number",
+            "description": "Default CBAM benchmark (Column B) in tCO2e per tonne of good."
+          },
+          {
+            "name": "indirect_emissions_included",
+            "type": "boolean",
+            "description": "Whether indirect electricity emissions are in scope under Reg (EU) 2023/956 Annex II (true for cement and fertilisers; false for iron-steel, aluminium, hydrogen)."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year of import (2026 to 2034)."
+          },
+          {
+            "name": "free_allocation_factor",
+            "type": "number",
+            "description": "CBAM free allocation factor for the year (0.975 in 2026 down to 0.000 in 2034)."
+          },
+          {
+            "name": "cbam_charge_factor",
+            "type": "number",
+            "description": "Complement of free_allocation_factor (1 - free_allocation_factor)."
+          },
+          {
+            "name": "regulation_ref",
+            "type": "string",
+            "description": "Primary EU legal reference (2031-2034 benchmarks flagged as provisional carry-forward)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "cbam_default_values_and_markups",
+      "path": "data/csv/cbam_default_values_and_markups.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Official EU CBAM fallback default values ('Other countries and territories') and 2026 statutory mark-ups from Implementing Regulation (EU) 2026/1740 (replacing Annex I of 2025/2621).",
+      "alternateFormats": [
+        {
+          "format": "json",
+          "path": "data/json/cbam_default_values_and_markups.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "data/parquet/cbam_default_values_and_markups.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "cn_code",
+            "type": "string",
+            "description": "Combined Nomenclature (CN) code (4 to 10 digits, normalized without spaces)."
+          },
+          {
+            "name": "product_name",
+            "type": "string",
+            "description": "Official CN product description."
+          },
+          {
+            "name": "production_route",
+            "type": "string",
+            "description": "Production route indicator from Annex I of Reg (EU) 2026/1740."
+          },
+          {
+            "name": "direct_default_tco2e_t",
+            "type": "number",
+            "description": "Direct default embedded emissions before mark-up (tCO2e/t)."
+          },
+          {
+            "name": "indirect_default_tco2e_t",
+            "type": "number",
+            "description": "Indirect default embedded emissions before mark-up (tCO2e/t). Zero where indirect emissions are excluded."
+          },
+          {
+            "name": "markup_pct",
+            "type": "number",
+            "description": "2026 statutory mark-up percentage under Reg (EU) 2026/1740 (10.0 for cement, iron-steel, aluminium, hydrogen; 1.0 for fertilisers)."
+          },
+          {
+            "name": "effective_default_tco2e_t",
+            "type": "number",
+            "description": "Effective 2026 default intensity after mark-up: published total default * (1 + markup_pct / 100), in tCO2e/t."
+          },
+          {
+            "name": "source_doc",
+            "type": "string",
+            "description": "Primary EU legal source and EUR-Lex URL."
+          }
+        ]
+      }
+    },
+    {
+      "name": "supplier_concentration_archetypes",
+      "path": "data/csv/supplier_concentration_archetypes.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Non-PII sector-level reference plant archetypes comparing solo-buyer payback vs shared buyer funding payback at the Q4 2026 provisional CBAM reference price (85.49 EUR/tCO2e).",
+      "alternateFormats": [
+        {
+          "format": "json",
+          "path": "data/json/supplier_concentration_archetypes.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "data/parquet/supplier_concentration_archetypes.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "CBAM sector (iron-steel, cement, aluminium, fertilisers)."
+          },
+          {
+            "name": "plant_archetype",
+            "type": "string",
+            "description": "Generic non-PII industrial plant archetype."
+          },
+          {
+            "name": "typical_capacity_t_yr",
+            "type": "integer",
+            "description": "Typical annual plant output capacity (tonnes/year)."
+          },
+          {
+            "name": "avg_buyer_share_pct",
+            "type": "number",
+            "description": "Illustrative single-buyer share of plant output (%)."
+          },
+          {
+            "name": "abatement_lever",
+            "type": "string",
+            "description": "Primary technical decarbonization lever."
+          },
+          {
+            "name": "intensity_reduction_pct",
+            "type": "number",
+            "description": "Typical plant emission intensity reduction from the lever (%)."
+          },
+          {
+            "name": "abatement_cost_eur_tco2e",
+            "type": "number",
+            "description": "Reference levelized abatement cost (EUR/tCO2e) from EU JRC, IEA, GCCA, and MPP literature."
+          },
+          {
+            "name": "solo_buyer_roi_yrs",
+            "type": "number",
+            "description": "Simple payback (years) if one buyer funds 100% of the upgrade alone while capturing only avg_buyer_share_pct of CBAM savings."
+          },
+          {
+            "name": "shared_funding_roi_yrs",
+            "type": "number",
+            "description": "Simple payback (years) under proportional shared buyer funding: (10 * abatement_cost_eur_tco2e) / 85.49."
+          }
+        ]
+      }
+    }
+  ]
+}

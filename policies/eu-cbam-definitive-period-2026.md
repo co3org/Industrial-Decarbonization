@@ -101,3 +101,7 @@ The gap between a producer's actual emissions and the benchmark is priced from d
 - European Parliament Legislative Observatory, [2025/0419(COD): text adopted by Parliament, 15 September 2026](https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1914940)
 - Council of the EU, [Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules (press release, 1 December 2026)](https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/)
 - European Commission, [Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism (IP/26/2634, 1 December 2026)](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634)
+
+## Open Data
+
+Machine-readable CBAM reference tables (EU ETS auction prices, benchmarks and phase-out factors, default values and mark-ups) and a reference calculator are in [data/cbam](../data/cbam/).

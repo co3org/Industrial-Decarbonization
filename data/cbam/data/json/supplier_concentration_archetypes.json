@@ -1,0 +1,90 @@
+[
+  {
+    "sector": "iron-steel",
+    "plant_archetype": "Integrated BF-BOF mill (export-oriented)",
+    "typical_capacity_t_yr": 2500000,
+    "avg_buyer_share_pct": 12.0,
+    "abatement_lever": "Waste-heat recovery and top-gas recycling",
+    "intensity_reduction_pct": 15.0,
+    "abatement_cost_eur_tco2e": 35.0,
+    "solo_buyer_roi_yrs": 34.08,
+    "shared_funding_roi_yrs": 4.09
+  },
+  {
+    "sector": "iron-steel",
+    "plant_archetype": "Integrated BF-BOF mill (export-oriented)",
+    "typical_capacity_t_yr": 2500000,
+    "avg_buyer_share_pct": 12.0,
+    "abatement_lever": "DRI-EAF conversion (natural gas / green H2 ready)",
+    "intensity_reduction_pct": 55.0,
+    "abatement_cost_eur_tco2e": 85.0,
+    "solo_buyer_roi_yrs": 82.83,
+    "shared_funding_roi_yrs": 9.94
+  },
+  {
+    "sector": "cement",
+    "plant_archetype": "Integrated dry-process clinker plant",
+    "typical_capacity_t_yr": 1000000,
+    "avg_buyer_share_pct": 20.0,
+    "abatement_lever": "Clinker substitution with calcined clay (LC3)",
+    "intensity_reduction_pct": 25.0,
+    "abatement_cost_eur_tco2e": 45.0,
+    "solo_buyer_roi_yrs": 26.3,
+    "shared_funding_roi_yrs": 5.26
+  },
+  {
+    "sector": "cement",
+    "plant_archetype": "Integrated dry-process clinker plant",
+    "typical_capacity_t_yr": 1000000,
+    "avg_buyer_share_pct": 20.0,
+    "abatement_lever": "Post-combustion amine CCS retrofit (Brevik-scale)",
+    "intensity_reduction_pct": 60.0,
+    "abatement_cost_eur_tco2e": 110.0,
+    "solo_buyer_roi_yrs": 64.35,
+    "shared_funding_roi_yrs": 12.87
+  },
+  {
+    "sector": "aluminium",
+    "plant_archetype": "Primary Hall-Heroult smelter (coal/gas grid)",
+    "typical_capacity_t_yr": 350000,
+    "avg_buyer_share_pct": 15.0,
+    "abatement_lever": "Smelter process efficiency and anode control",
+    "intensity_reduction_pct": 18.0,
+    "abatement_cost_eur_tco2e": 55.0,
+    "solo_buyer_roi_yrs": 42.87,
+    "shared_funding_roi_yrs": 6.43
+  },
+  {
+    "sector": "aluminium",
+    "plant_archetype": "Secondary remelt and recycling casthouse",
+    "typical_capacity_t_yr": 150000,
+    "avg_buyer_share_pct": 25.0,
+    "abatement_lever": "Closed-loop scrap sorting and regenerative burners",
+    "intensity_reduction_pct": 30.0,
+    "abatement_cost_eur_tco2e": 30.0,
+    "solo_buyer_roi_yrs": 14.04,
+    "shared_funding_roi_yrs": 3.51
+  },
+  {
+    "sector": "fertilisers",
+    "plant_archetype": "Natural-gas SMR ammonia plant",
+    "typical_capacity_t_yr": 600000,
+    "avg_buyer_share_pct": 18.0,
+    "abatement_lever": "Process CO2 capture and storage (CCS) retrofit",
+    "intensity_reduction_pct": 65.0,
+    "abatement_cost_eur_tco2e": 70.0,
+    "solo_buyer_roi_yrs": 45.5,
+    "shared_funding_roi_yrs": 8.19
+  },
+  {
+    "sector": "fertilisers",
+    "plant_archetype": "Nitric acid production unit",
+    "typical_capacity_t_yr": 400000,
+    "avg_buyer_share_pct": 15.0,
+    "abatement_lever": "Tertiary N2O catalytic abatement",
+    "intensity_reduction_pct": 80.0,
+    "abatement_cost_eur_tco2e": 15.0,
+    "solo_buyer_roi_yrs": 11.67,
+    "shared_funding_roi_yrs": 1.75
+  }
+]

@@ -1,0 +1,199 @@
+sector,cn_code_group,product_name,eu_ets_benchmark_tco2e_per_t,indirect_emissions_included,year,free_allocation_factor,cbam_charge_factor,regulation_ref
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (A),Grey cement clinker,0.666,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (B),White cement clinker,0.859,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (B),White cement clinker,0.859,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (B),White cement clinker,0.859,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (B),White cement clinker,0.859,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (B),White cement clinker,0.859,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 10 00 (B),White cement clinker,0.859,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (B),White cement clinker,0.859,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (B),White cement clinker,0.859,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 10 00 (B),White cement clinker,0.859,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 29 00,Grey Portland cement,0.666,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 29 00,Grey Portland cement,0.666,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 29 00,Grey Portland cement,0.666,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 29 00,Grey Portland cement,0.666,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 29 00,Grey Portland cement,0.666,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 29 00,Grey Portland cement,0.666,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 29 00,Grey Portland cement,0.666,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 29 00,Grey Portland cement,0.666,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 29 00,Grey Portland cement,0.666,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 21 00,White Portland cement,0.859,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 21 00,White Portland cement,0.859,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 21 00,White Portland cement,0.859,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 21 00,White Portland cement,0.859,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 21 00,White Portland cement,0.859,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 21 00,White Portland cement,0.859,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 21 00,White Portland cement,0.859,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 21 00,White Portland cement,0.859,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 21 00,White Portland cement,0.859,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2523 90 00 (A),Blended hydraulic cement (CEM II),0.666,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+cement,2507 00 80,Calcined clay (kaolinic clays),0.666,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (C),Hot-rolled flat steel coil (BF-BOF route),1.37,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (D),Hot-rolled flat steel coil (DRI-EAF route),0.481,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7208 10 00 (E),Hot-rolled flat steel coil (Scrap-EAF route),0.072,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (C),Steel rebar / deformed bars and rods (BF-BOF route),1.364,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (D),Steel rebar / deformed bars and rods (DRI-EAF route),0.475,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7214 20 00 (E),Steel rebar / deformed bars and rods (Scrap-EAF route),0.066,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.189,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.189,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+iron-steel,7219 11 00,Stainless steel hot-rolled coil,1.151,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (K),Unwrought aluminium (primary smelting route),1.423,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7601 (L),Unwrought aluminium (secondary/remelted route),0.091,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (K),Aluminium bars and rods (primary route),1.485,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+aluminium,7604 10 10 (L),Aluminium bars and rods (secondary route),0.148,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2814 10 00,Anhydrous ammonia,1.522,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3102 10 19,Urea (>45% nitrogen),0.902,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,2808 00 00,Nitric acid and sulphonitric acids,0.582,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+fertilisers,3105 20 10,NPK mineral fertilisers (>10% nitrogen),0.434,True,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+hydrogen,2804 10 00,Hydrogen,5.089,False,2026,0.975,0.025,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+hydrogen,2804 10 00,Hydrogen,5.089,False,2027,0.95,0.05,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+hydrogen,2804 10 00,Hydrogen,5.089,False,2028,0.9,0.1,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+hydrogen,2804 10 00,Hydrogen,5.089,False,2029,0.775,0.225,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+hydrogen,2804 10 00,Hydrogen,5.089,False,2030,0.515,0.485,Implementing Reg (EU) 2025/2620 Annex 5.3 Col B; Directive (EU) 2023/959 Art. 10a(1a); Decision (EU) 2026/1862
+hydrogen,2804 10 00,Hydrogen,5.089,False,2031,0.39,0.61,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+hydrogen,2804 10 00,Hydrogen,5.089,False,2032,0.265,0.735,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+hydrogen,2804 10 00,Hydrogen,5.089,False,2033,0.14,0.86,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
+hydrogen,2804 10 00,Hydrogen,5.089,False,2034,0.0,1.0,Directive (EU) 2023/959 Art. 10a(1a); 2030 benchmark from Reg (EU) 2025/2620 carried forward provisionally
