@@ -175,6 +175,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [Ammonia and Nitrogen Fertilizer Decarbonization Pathways (2026)](topics/ammonia-fertilizer-decarbonization-pathways.md)
 - [Calcined Clay as a Low-Cost Pathway for Cement Decarbonization (2026)](topics/calcined-clay-cement-decarbonization.md)
 - [Cement Decarbonization Pathways (2026)](topics/cement-decarbonization-pathways.md)
+- [Near-Zero Emission Steel and Cement: Threshold Definitions](topics/near-zero-emission-steel-cement-definitions.md)
 - [Carbon Capture, Utilization, and Storage (CCUS) for Steel and Cement Decarbonization](topics/carbon-capture-steel-cement.md)
 - [CCUS for Cement Decarbonization](topics/ccus-cement-decarbonization.md)
 - [Ceramics Decarbonization Pathways (Europe, 2026)](topics/ceramics-decarbonization-pathways.md)
