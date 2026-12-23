@@ -227,6 +227,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [CIF Seven Countries Developing Investment Plans for Heavy Industry Decarbonization (2026)](policies/cif-seven-countries-heavy-industry-decarbonization-plans-2026.md)
 - [Colorado Energy Office $5.2 Million Clean Air Program Grants for Industrial Decarbonization (2026)](policies/colorado-industrial-decarbonization-grants-2026.md)
 - [EU Carbon Border Adjustment Mechanism (CBAM): Definitive Period from 2026](policies/eu-cbam-definitive-period-2026.md)
+- [UK Carbon Border Adjustment Mechanism (CBAM) from 1 January 2027](policies/uk-cbam-2027.md)
 - [EU CBAM Extension to Steel- and Aluminium-Intensive Downstream Goods (from 2028)](policies/eu-cbam-downstream-extension-2028.md)
 - [EU CBAM Year 2 open dataset (CSV, JSON, Parquet) and reference calculator](data/cbam/)
 - [EU Carbon Market Reform: ETS Review Proposal of 17 July 2026](policies/eu-carbon-market-reform-2026.md)
