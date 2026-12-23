@@ -1,0 +1,2 @@
+t k of ["Emissions scope","carbon dioxide","nitrous","perfluoro","precursor"]) { let i=t.indexOf(k); if(i>=0) console.log("##",k,":",t.slice(Math.max(0,i-150),i+450).replace(/\n+/g," ")); }
+const ln=[...t.matchAll(/\]\((https?:[^)]+)\)/g)].map(x=>x[1]).filter(l=>/rate/i.test(l)); console.log(ln)
