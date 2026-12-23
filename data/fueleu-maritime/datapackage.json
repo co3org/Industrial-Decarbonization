@@ -1,0 +1,401 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fueleu-maritime-open-data",
+  "title": "FuelEU Maritime Year 2 Open Dataset (Regulation (EU) 2023/1805)",
+  "description": "Versioned, machine-readable FuelEU Maritime reference tables (2025-2050 GHG intensity targets, Annex II default emission factors, compliance/penalty/pooling rules, and illustrative multi-charterer corridor shared-funding archetypes) with primary EUR-Lex and European Commission source links.",
+  "version": "0.1.0",
+  "created": "2026-12-23",
+  "homepage": "https://github.com/co3org/Industrial-Decarbonization/tree/main/data/fueleu-maritime",
+  "attribution": "Source: Carbon3 Data Hub, https://carbon3.net/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Regulation (EU) 2023/1805 of 13 September 2023 (FuelEU Maritime, OJ L 234, 22.9.2023)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1805"
+    },
+    {
+      "title": "European Commission DG MOVE, Guidance on the FuelEU Maritime Regulation (Version 08 October 2025)",
+      "path": "https://transport.ec.europa.eu/document/download/d4426ccc-ef46-4292-8b6d-5bf7a620f5ba_en"
+    },
+    {
+      "title": "Directive (EU) 2018/2001 (Renewable Energy Directive II, Annex III, V, VI)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018L2001"
+    },
+    {
+      "title": "IRENA and Methanol Institute, Innovation Outlook: Renewable Methanol (2021)",
+      "path": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2021/Jan/IRENA_Innovation_Renewable_Methanol_2021.pdf"
+    }
+  ],
+  "resources": [
+    {
+      "name": "fueleu_ghg_targets",
+      "profile": "tabular-data-resource",
+      "path": "tables/csv/fueleu_ghg_targets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/fueleu_ghg_targets.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/fueleu_ghg_targets.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 26,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "compliance_period",
+            "type": "string"
+          },
+          {
+            "name": "reference_2020_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "reduction_pct",
+            "type": "number"
+          },
+          {
+            "name": "target_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "rfnbo_2x_reward_active",
+            "type": "boolean"
+          },
+          {
+            "name": "rfnbo_2pct_subtarget_conditional",
+            "type": "boolean"
+          },
+          {
+            "name": "legal_citation",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fueleu_annex2_default_factors",
+      "profile": "tabular-data-resource",
+      "path": "tables/csv/fueleu_annex2_default_factors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/fueleu_annex2_default_factors.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/fueleu_annex2_default_factors.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 38,
+      "schema": {
+        "fields": [
+          {
+            "name": "pathway_id",
+            "type": "string"
+          },
+          {
+            "name": "fuel_class",
+            "type": "string"
+          },
+          {
+            "name": "pathway_name",
+            "type": "string"
+          },
+          {
+            "name": "fuel_consumer_unit",
+            "type": "string"
+          },
+          {
+            "name": "lcv_mj_per_g",
+            "type": "number"
+          },
+          {
+            "name": "lcv_status",
+            "type": "string"
+          },
+          {
+            "name": "wtt_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "wtt_status",
+            "type": "string"
+          },
+          {
+            "name": "cf_co2_g_per_g",
+            "type": "number"
+          },
+          {
+            "name": "cf_co2_status",
+            "type": "string"
+          },
+          {
+            "name": "cf_ch4_g_per_g",
+            "type": "number"
+          },
+          {
+            "name": "cf_ch4_status",
+            "type": "string"
+          },
+          {
+            "name": "cf_n2o_g_per_g",
+            "type": "number"
+          },
+          {
+            "name": "cf_n2o_status",
+            "type": "string"
+          },
+          {
+            "name": "c_slip_pct",
+            "type": "number"
+          },
+          {
+            "name": "c_slip_status",
+            "type": "string"
+          },
+          {
+            "name": "computed_ttw_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "computed_wtw_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "has_tbm_or_na",
+            "type": "boolean"
+          },
+          {
+            "name": "requires_red_certification",
+            "type": "boolean"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "legal_citation",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fueleu_compliance_rules",
+      "profile": "tabular-data-resource",
+      "path": "tables/csv/fueleu_compliance_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/fueleu_compliance_rules.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/fueleu_compliance_rules.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 23,
+      "schema": {
+        "fields": [
+          {
+            "name": "rule_id",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "numeric_value",
+            "type": "number"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "rule_detail",
+            "type": "string"
+          },
+          {
+            "name": "legal_citation",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "corridor_charterer_archetypes",
+      "profile": "tabular-data-resource",
+      "path": "tables/csv/corridor_charterer_archetypes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/corridor_charterer_archetypes.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/corridor_charterer_archetypes.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 6,
+      "schema": {
+        "fields": [
+          {
+            "name": "archetype_id",
+            "type": "string"
+          },
+          {
+            "name": "corridor",
+            "type": "string"
+          },
+          {
+            "name": "voyage_scope",
+            "type": "string"
+          },
+          {
+            "name": "scope_factor",
+            "type": "number"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "charterer_count",
+            "type": "integer"
+          },
+          {
+            "name": "baseline_vlsfo_tonnes",
+            "type": "number"
+          },
+          {
+            "name": "vlsfo_price_eur_per_t",
+            "type": "number"
+          },
+          {
+            "name": "alt_fuel_name",
+            "type": "string"
+          },
+          {
+            "name": "alt_fuel_lcv_mj_per_g",
+            "type": "number"
+          },
+          {
+            "name": "alt_fuel_wtw_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "alt_fuel_price_eur_per_t",
+            "type": "number"
+          },
+          {
+            "name": "rfnbo_reward_factor",
+            "type": "number"
+          },
+          {
+            "name": "ghgie_target_gco2eq_per_mj",
+            "type": "number"
+          },
+          {
+            "name": "total_energy_in_scope_mj",
+            "type": "number"
+          },
+          {
+            "name": "baseline_penalty_eur",
+            "type": "number"
+          },
+          {
+            "name": "required_alt_energy_share_pct",
+            "type": "number"
+          },
+          {
+            "name": "alt_fuel_tonnes_in_scope",
+            "type": "number"
+          },
+          {
+            "name": "green_premium_eur",
+            "type": "number"
+          },
+          {
+            "name": "net_savings_vs_penalty_eur",
+            "type": "number"
+          },
+          {
+            "name": "per_charterer_contribution_eur",
+            "type": "number"
+          },
+          {
+            "name": "per_charterer_penalty_avoided_eur",
+            "type": "number"
+          },
+          {
+            "name": "physical_co2e_abated_tonnes",
+            "type": "number"
+          },
+          {
+            "name": "net_cost_per_tco2e_abated_eur",
+            "type": "number"
+          },
+          {
+            "name": "fuel_price_source",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
