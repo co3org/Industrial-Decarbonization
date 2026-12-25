@@ -1,0 +1,227 @@
+{
+  "profile": "tabular-data-package",
+  "name": "scope3-sbti-divergence-open-data",
+  "title": "Corporate Scope 3 Trajectory and Sector Divergence Open Dataset",
+  "description": "Versioned, machine-readable snapshot of 961 multi-year corporate Scope 3 emissions trajectories and 78 sector divergence summaries retrieved live from Carbon3's free public API on 2026-12-25, paired with a pure-stdlib Python starter script and reproducible Jupyter notebook.",
+  "version": "0.1.0",
+  "created": "2026-12-25",
+  "homepage": "https://github.com/co3org/Industrial-Decarbonization/tree/main/data/scope3-sbti-divergence",
+  "attribution": "Source: Carbon3 Data Hub, https://carbon3.net/data/scope3-reality-check and https://carbon3.net/data/api",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carbon3 Scope 3 Reality Check Leaderboard",
+      "path": "https://carbon3.net/data/scope3-reality-check"
+    },
+    {
+      "title": "Carbon3 Data Hub Free Public Emissions API (v1)",
+      "path": "https://carbon3.net/data/api"
+    },
+    {
+      "title": "Carbon3 Data Hub Emissions API OpenAPI Specification",
+      "path": "https://carbon3.net/api/v1/openapi.json"
+    },
+    {
+      "title": "Carbon3 Scope 3 Reality Check Public JSON Endpoint",
+      "path": "https://carbon3.net/api/data/scope3-reality-check"
+    }
+  ],
+  "resources": [
+    {
+      "name": "scope3_trajectory_snapshot",
+      "profile": "tabular-data-resource",
+      "path": "tables/csv/scope3_trajectory_snapshot.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/scope3_trajectory_snapshot.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/scope3_trajectory_snapshot.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 961,
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Disclosing company name (em dashes normalized to ASCII hyphens)"
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "Carbon3 Data Hub company slug"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Industry sector classification"
+          },
+          {
+            "name": "primary_category",
+            "type": "string",
+            "description": "Carbon3 thematic bucket (ai_hyperscalers, heavy_industry, food_agri, exited_removed, other)"
+          },
+          {
+            "name": "baseline_year",
+            "type": "integer",
+            "description": "Earliest disclosed Scope 3 reporting year in series"
+          },
+          {
+            "name": "baseline_scope3_tco2e",
+            "type": "number",
+            "description": "Baseline disclosed Scope 3 emissions in tonnes CO2e"
+          },
+          {
+            "name": "latest_year",
+            "type": "integer",
+            "description": "Most recent disclosed Scope 3 reporting year in series"
+          },
+          {
+            "name": "latest_scope3_tco2e",
+            "type": "number",
+            "description": "Latest disclosed Scope 3 emissions in tonnes CO2e"
+          },
+          {
+            "name": "years_disclosed",
+            "type": "integer",
+            "description": "Number of disclosed Scope 3 reporting years"
+          },
+          {
+            "name": "scope3_delta_tco2e",
+            "type": "number",
+            "description": "Absolute change (latest_scope3_tco2e - baseline_scope3_tco2e) in tonnes CO2e"
+          },
+          {
+            "name": "scope3_pct_change",
+            "type": "number",
+            "description": "Percentage change from baseline to latest Scope 3 (rounded to 1 decimal)"
+          },
+          {
+            "name": "trajectory",
+            "type": "string",
+            "description": "Trajectory classification: rising (> +2.0%), flat (-2.0% to +2.0%), falling (< -2.0%)"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Primary corporate sustainability report or filing URL"
+          },
+          {
+            "name": "datahub_url",
+            "type": "string",
+            "description": "Carbon3 Data Hub company page URL"
+          },
+          {
+            "name": "retrieved_at",
+            "type": "string",
+            "description": "UTC retrieval date (YYYY-MM-DD)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sector_divergence_summary",
+      "profile": "tabular-data-resource",
+      "path": "tables/csv/sector_divergence_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/sector_divergence_summary.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/sector_divergence_summary.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 78,
+      "schema": {
+        "fields": [
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Industry sector classification"
+          },
+          {
+            "name": "total_companies",
+            "type": "integer",
+            "description": "Number of multi-year Scope 3 companies in sector"
+          },
+          {
+            "name": "rising_count",
+            "type": "integer",
+            "description": "Companies with rising Scope 3 (> +2.0%)"
+          },
+          {
+            "name": "flat_count",
+            "type": "integer",
+            "description": "Companies with flat Scope 3 (-2.0% to +2.0%)"
+          },
+          {
+            "name": "falling_count",
+            "type": "integer",
+            "description": "Companies with falling Scope 3 (< -2.0%)"
+          },
+          {
+            "name": "rising_pct",
+            "type": "number",
+            "description": "Share of sector companies rising (%)"
+          },
+          {
+            "name": "flat_pct",
+            "type": "number",
+            "description": "Share of sector companies flat (%)"
+          },
+          {
+            "name": "falling_pct",
+            "type": "number",
+            "description": "Share of sector companies falling (%)"
+          },
+          {
+            "name": "median_pct_change",
+            "type": "number",
+            "description": "Median company-level Scope 3 percentage change (%)"
+          },
+          {
+            "name": "total_baseline_scope3_tco2e",
+            "type": "number",
+            "description": "Sum of baseline Scope 3 emissions in sector (tonnes CO2e)"
+          },
+          {
+            "name": "total_latest_scope3_tco2e",
+            "type": "number",
+            "description": "Sum of latest Scope 3 emissions in sector (tonnes CO2e)"
+          },
+          {
+            "name": "total_delta_tco2e",
+            "type": "number",
+            "description": "Net Scope 3 change across sector (tonnes CO2e)"
+          },
+          {
+            "name": "volume_weighted_pct_change",
+            "type": "number",
+            "description": "Volume-weighted Scope 3 change (total_delta / total_baseline * 100, %)"
+          }
+        ]
+      }
+    }
+  ]
+}
