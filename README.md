@@ -232,6 +232,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [EU CBAM Year 2 open dataset (CSV, JSON, Parquet) and reference calculator](data/cbam/)
 - [EU CBAM 2027 default mark-up and verification payback dataset (CSV, JSON, Parquet, notebook)](data/cbam-2027-payback/)
 - [FuelEU Maritime Year 2 open dataset (CSV, JSON, Parquet) and reference calculator](data/fueleu-maritime/)
+- [Corporate Scope 3 trajectory and sector divergence open dataset (CSV, JSON, Parquet), Python API starter, and notebook](data/scope3-sbti-divergence/)
 - [ReFuelEU Aviation: EU Sustainable Aviation Fuel Mandates and the 2025 Results](policies/refueleu-aviation-saf-mandates.md)
 - [EU Carbon Market Reform: ETS Review Proposal of 17 July 2026](policies/eu-carbon-market-reform-2026.md)
 - [EU Clean Industrial Deal 2026](policies/eu-clean-industrial-deal-2026.md)
