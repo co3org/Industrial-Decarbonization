@@ -230,6 +230,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [UK Carbon Border Adjustment Mechanism (CBAM) from 1 January 2027](policies/uk-cbam-2027.md)
 - [EU CBAM Extension to Steel- and Aluminium-Intensive Downstream Goods (from 2028)](policies/eu-cbam-downstream-extension-2028.md)
 - [EU CBAM Year 2 open dataset (CSV, JSON, Parquet) and reference calculator](data/cbam/)
+- [EU CBAM 2027 default mark-up and verification payback dataset (CSV, JSON, Parquet, notebook)](data/cbam-2027-payback/)
 - [FuelEU Maritime Year 2 open dataset (CSV, JSON, Parquet) and reference calculator](data/fueleu-maritime/)
 - [ReFuelEU Aviation: EU Sustainable Aviation Fuel Mandates and the 2025 Results](policies/refueleu-aviation-saf-mandates.md)
 - [EU Carbon Market Reform: ETS Review Proposal of 17 July 2026](policies/eu-carbon-market-reform-2026.md)

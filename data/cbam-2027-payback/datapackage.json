@@ -1,0 +1,437 @@
+{
+  "profile": "tabular-data-package",
+  "name": "cbam-2027-payback-open-data",
+  "title": "EU CBAM 2027 Default Mark-up & Verification Payback Open Dataset",
+  "description": "Versioned, machine-readable tables reproducing the 2027 EU CBAM default-value mark-up (20% for steel, cement, aluminum; 1% for fertilizers under Implementing Reg (EU) 2026/1740), free-allocation phase-out (Directive (EU) 2023/959), country-sector verification dividends for the top 30 EU import routes, and illustrative exporter audit payback scenarios.",
+  "version": "0.1.0",
+  "created": "2026-12-25",
+  "homepage": "https://github.com/co3org/Industrial-Decarbonization/tree/main/data/cbam-2027-payback",
+  "attribution": "Source: Carbon3 Data Hub, https://carbon3.net/policy/cbam-payback-map",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Commission Implementing Regulation (EU) 2026/1740 (CBAM default values and mark-ups)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1740"
+    },
+    {
+      "title": "Commission Implementing Regulation (EU) 2025/2620 (CBAM benchmarks)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2620"
+    },
+    {
+      "title": "Directive (EU) 2023/959 Art. 10a(1a) (EU ETS free allocation phase-out for CBAM)",
+      "path": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L0959"
+    },
+    {
+      "title": "Carbon3 CBAM 2027 Payback Map",
+      "path": "https://carbon3.net/policy/cbam-payback-map"
+    },
+    {
+      "title": "Carbon3 Free Public Company Emissions API",
+      "path": "https://carbon3.net/data/api"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cbam_2027_country_sector_dividend",
+      "profile": "tabular-data-resource",
+      "title": "CBAM 2027 Country-Sector Default Mark-up & Verification Dividend (Top 30 EU Import Routes)",
+      "description": "2026 vs 2027 default-value and verified-actual CBAM bills, verification dividends, 10% abatement savings, and audit payback volumes for the 30 largest EU import routes.",
+      "path": "tables/csv/cbam_2027_country_sector_dividend.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/cbam_2027_country_sector_dividend.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/cbam_2027_country_sector_dividend.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 30,
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by 2025 default-basis embedded CO2e (1..30)"
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Exporting country name"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "CBAM sector: steel, cement, aluminum, or fertilizers"
+          },
+          {
+            "name": "top_cn_codes",
+            "type": "string",
+            "description": "Top CN codes by 2025 EU import tonnage share"
+          },
+          {
+            "name": "eu_imports_2025_tonnes",
+            "type": "integer",
+            "description": "2025 EU-27 import volume in tonnes (Eurostat Comext)"
+          },
+          {
+            "name": "eu_imports_2025_mt",
+            "type": "number",
+            "description": "2025 EU-27 import volume in million tonnes"
+          },
+          {
+            "name": "embedded_emissions_default_mtco2e",
+            "type": "number",
+            "description": "2025 embedded CO2e on default-value basis (MtCO2e)"
+          },
+          {
+            "name": "base_default_intensity_tco2e_per_t",
+            "type": "number",
+            "description": "Trade-weighted base default intensity before mark-up (tCO2e/t)"
+          },
+          {
+            "name": "avg_ets_benchmark_tco2e_per_t",
+            "type": "number",
+            "description": "Trade-weighted EU ETS CBAM benchmark (tCO2e/t)"
+          },
+          {
+            "name": "markup_2026_pct",
+            "type": "number",
+            "description": "2026 statutory default mark-up percentage"
+          },
+          {
+            "name": "markup_2027_pct",
+            "type": "number",
+            "description": "2027 statutory default mark-up percentage"
+          },
+          {
+            "name": "cbam_certificate_price_eur_tco2e",
+            "type": "number",
+            "description": "CBAM certificate price in EUR/tCO2e (EC Q3 2026: 82.32)"
+          },
+          {
+            "name": "bill_default_2026_eur_t",
+            "type": "number",
+            "description": "2026 CBAM bill using default value with mark-up (EUR/t)"
+          },
+          {
+            "name": "bill_verified_2026_eur_t",
+            "type": "number",
+            "description": "2026 CBAM bill at verified intensity equal to base default (EUR/t)"
+          },
+          {
+            "name": "verification_dividend_2026_eur_t",
+            "type": "number",
+            "description": "2026 verification dividend removing mark-up (EUR/t)"
+          },
+          {
+            "name": "bill_default_2027_eur_t",
+            "type": "number",
+            "description": "2027 CBAM bill using default value with mark-up (EUR/t)"
+          },
+          {
+            "name": "bill_verified_2027_eur_t",
+            "type": "number",
+            "description": "2027 CBAM bill at verified intensity equal to base default (EUR/t)"
+          },
+          {
+            "name": "verification_dividend_2027_eur_t",
+            "type": "number",
+            "description": "2027 verification dividend removing mark-up (EUR/t)"
+          },
+          {
+            "name": "yoy_default_bill_increase_eur_t",
+            "type": "number",
+            "description": "2026-to-2027 increase in default-value CBAM bill (EUR/t)"
+          },
+          {
+            "name": "yoy_dividend_jump_eur_t",
+            "type": "number",
+            "description": "2026-to-2027 jump in verification dividend (EUR/t)"
+          },
+          {
+            "name": "reduction_10pct_saving_2027_eur_t",
+            "type": "number",
+            "description": "Additional 2027 CBAM saving from a 10% plant emissions reduction (EUR/t)"
+          },
+          {
+            "name": "audit_payback_tonnes_at_25k_eur",
+            "type": "integer",
+            "description": "Export tonnes needed for 2027 verification dividend to pay back an illustrative EUR 25,000 audit"
+          },
+          {
+            "name": "steel_capex_payback_years",
+            "type": "number",
+            "description": "Illustrative steel route-switch payback in years (SSAB Lulea EUR 1,800/t proxy); null where not applicable"
+          },
+          {
+            "name": "policy_flag",
+            "type": "string",
+            "description": "Policy screening note (sanctioned, uk_ets_link_pending, or empty)"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Primary regulatory and model provenance"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cbam_markup_schedule_2026_2034",
+      "profile": "tabular-data-resource",
+      "title": "CBAM Default Mark-up & Free-Allocation Phase-Out Schedule (2026-2034)",
+      "description": "Annual free-allocation phase-out (fa_factor), default-value mark-ups (10%/20%/30% heavy industry; 1% fertilizers), and EU ETS price sensitivity across EUR 75, 82.32, 85, and 100/tCO2e.",
+      "path": "tables/csv/cbam_markup_schedule_2026_2034.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/cbam_markup_schedule_2026_2034.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/cbam_markup_schedule_2026_2034.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 36,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "CBAM compliance year (2026..2034)"
+          },
+          {
+            "name": "ets_price_scenario",
+            "type": "string",
+            "description": "ETS price sensitivity scenario identifier"
+          },
+          {
+            "name": "ets_price_eur_tco2e",
+            "type": "number",
+            "description": "Assumed EU ETS / CBAM certificate price (EUR/tCO2e)"
+          },
+          {
+            "name": "fa_factor",
+            "type": "number",
+            "description": "Free-allocation factor under Directive (EU) 2023/959 Art. 10a(1a)"
+          },
+          {
+            "name": "cbam_charge_factor",
+            "type": "number",
+            "description": "CBAM phase-in factor (1 - fa_factor)"
+          },
+          {
+            "name": "heavy_industry_markup_pct",
+            "type": "number",
+            "description": "Default-value mark-up for steel, cement, aluminum, hydrogen (%)"
+          },
+          {
+            "name": "fertilizer_markup_pct",
+            "type": "number",
+            "description": "Default-value mark-up for fertilizers (%)"
+          },
+          {
+            "name": "steel_cn7208_default_bill_eur_t",
+            "type": "number",
+            "description": "BF-BOF hot-rolled steel coil (CN 7208) default bill (EUR/t)"
+          },
+          {
+            "name": "steel_cn7208_verification_dividend_eur_t",
+            "type": "number",
+            "description": "BF-BOF hot-rolled steel coil (CN 7208) verification dividend (EUR/t)"
+          },
+          {
+            "name": "aluminum_cn7601_default_bill_eur_t",
+            "type": "number",
+            "description": "Primary unwrought aluminum (CN 7601) default bill (EUR/t)"
+          },
+          {
+            "name": "aluminum_cn7601_verification_dividend_eur_t",
+            "type": "number",
+            "description": "Primary unwrought aluminum (CN 7601) verification dividend (EUR/t)"
+          },
+          {
+            "name": "cement_cn2523_default_bill_eur_t",
+            "type": "number",
+            "description": "Grey cement clinker (CN 2523100090) default bill (EUR/t)"
+          },
+          {
+            "name": "cement_cn2523_verification_dividend_eur_t",
+            "type": "number",
+            "description": "Grey cement clinker (CN 2523100090) verification dividend (EUR/t)"
+          },
+          {
+            "name": "ammonia_cn2814_default_bill_eur_t",
+            "type": "number",
+            "description": "Anhydrous ammonia (CN 28141000) default bill (EUR/t)"
+          },
+          {
+            "name": "ammonia_cn2814_verification_dividend_eur_t",
+            "type": "number",
+            "description": "Anhydrous ammonia (CN 28141000) verification dividend (EUR/t)"
+          },
+          {
+            "name": "regulation_ref",
+            "type": "string",
+            "description": "Primary EU regulatory citations"
+          }
+        ]
+      }
+    },
+    {
+      "name": "exporter_payback_scenarios",
+      "profile": "tabular-data-resource",
+      "title": "Illustrative Exporter Verification Payback & Shared Buyer Funding Scenarios",
+      "description": "Non-PII export shipment archetypes across steel, aluminum, cement, and fertilizers showing audit payback periods and buyer-funded shared verification economics.",
+      "path": "tables/csv/exporter_payback_scenarios.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "alternates": [
+        {
+          "format": "json",
+          "path": "tables/json/exporter_payback_scenarios.json",
+          "mediatype": "application/json"
+        },
+        {
+          "format": "parquet",
+          "path": "tables/parquet/exporter_payback_scenarios.parquet",
+          "mediatype": "application/vnd.apache.parquet"
+        }
+      ],
+      "row_count": 10,
+      "schema": {
+        "fields": [
+          {
+            "name": "scenario_id",
+            "type": "string",
+            "description": "Illustrative exporter archetype identifier (non-PII)"
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Exporting country"
+          },
+          {
+            "name": "iso2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2 country code"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "CBAM sector"
+          },
+          {
+            "name": "representative_cn_code",
+            "type": "string",
+            "description": "Representative CN code headings"
+          },
+          {
+            "name": "annual_eu_export_tonnes",
+            "type": "integer",
+            "description": "Illustrative annual EU export shipment volume (tonnes)"
+          },
+          {
+            "name": "buyer_count_in_corridor",
+            "type": "integer",
+            "description": "Number of EU buyers sharing verification funding in the corridor"
+          },
+          {
+            "name": "base_default_intensity_tco2e_per_t",
+            "type": "number",
+            "description": "Country-sector trade-weighted base default intensity (tCO2e/t)"
+          },
+          {
+            "name": "avg_ets_benchmark_tco2e_per_t",
+            "type": "number",
+            "description": "Country-sector trade-weighted EU ETS benchmark (tCO2e/t)"
+          },
+          {
+            "name": "ets_price_eur_tco2e",
+            "type": "number",
+            "description": "CBAM certificate price (EUR/tCO2e)"
+          },
+          {
+            "name": "markup_2027_pct",
+            "type": "number",
+            "description": "2027 statutory default mark-up (%)"
+          },
+          {
+            "name": "annual_default_bill_2027_eur",
+            "type": "number",
+            "description": "Annual 2027 CBAM bill on default values (EUR)"
+          },
+          {
+            "name": "annual_verified_bill_2027_eur",
+            "type": "number",
+            "description": "Annual 2027 CBAM bill with verified data at base default (EUR)"
+          },
+          {
+            "name": "annual_verification_dividend_2027_eur",
+            "type": "number",
+            "description": "Annual 2027 verification dividend across the shipment (EUR)"
+          },
+          {
+            "name": "accredited_audit_cost_eur",
+            "type": "number",
+            "description": "Illustrative annual accredited CBAM verification audit cost (EUR)"
+          },
+          {
+            "name": "audit_payback_tonnes",
+            "type": "integer",
+            "description": "Tonnes required to recover the audit cost from the 2027 dividend"
+          },
+          {
+            "name": "audit_payback_months",
+            "type": "number",
+            "description": "Months required to recover the audit cost at illustrative volume"
+          },
+          {
+            "name": "annual_10pct_abatement_saving_2027_eur",
+            "type": "number",
+            "description": "Additional annual 2027 CBAM saving from a 10% plant intensity cut (EUR)"
+          },
+          {
+            "name": "shared_funding_per_buyer_eur",
+            "type": "number",
+            "description": "Buyer-funded share of accredited audit cost per EU buyer (EUR)"
+          },
+          {
+            "name": "net_year1_buyer_savings_per_buyer_eur",
+            "type": "number",
+            "description": "Net Year-1 CBAM savings per EU buyer after funding the audit (EUR)"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Archetype context and caveats"
+          }
+        ]
+      }
+    }
+  ]
+}
