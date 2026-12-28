@@ -234,6 +234,7 @@ These strategies are often complementary. Most successful industrial decarboniza
 - [FuelEU Maritime Year 2 open dataset (CSV, JSON, Parquet) and reference calculator](data/fueleu-maritime/)
 - [Corporate Scope 3 trajectory and sector divergence open dataset (CSV, JSON, Parquet), Python API starter, and notebook](data/scope3-sbti-divergence/)
 - [ReFuelEU Aviation: EU Sustainable Aviation Fuel Mandates and the 2025 Results](policies/refueleu-aviation-saf-mandates.md)
+- [EU Methane Regulation: Oil, Gas and Coal Rules after the December 2026 Amendment](policies/eu-methane-regulation-oil-gas-coal.md)
 - [EU Carbon Market Reform: ETS Review Proposal of 17 July 2026](policies/eu-carbon-market-reform-2026.md)
 - [EU Clean Industrial Deal 2026](policies/eu-clean-industrial-deal-2026.md)
 - [EU CO2 Storage Obligation: The Net-Zero Industry Act's 50 Mt Injection Target (2026 Status)](policies/eu-nzia-co2-storage-obligation-2026.md)
