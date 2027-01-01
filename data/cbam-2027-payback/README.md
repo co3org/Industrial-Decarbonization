@@ -6,6 +6,8 @@ Interactive map and full narrative guide: **[carbon3.net/policy/cbam-payback-map
 Companion base CBAM Year 2 tables (260 CN default values, benchmarks, EEX auction prices): **[../cbam/](../cbam/)**
 Free public company Scope 1/2/3 emissions API (no key required): **[carbon3.net/data/api](https://carbon3.net/data/api)**
 
+> **Update (1 January 2027):** This dataset was built before [Commission Implementing Regulation (EU) 2026/2865](https://eur-lex.europa.eu/eli/reg_impl/2026/2865/oj/eng) began to apply. For Turkish cement and Egyptian iron and steel, the 2027 defaults and, for many Egyptian steel codes, the production routes used to select the free-allocation benchmark have changed. The corresponding figures in this version still use the earlier values. See [EU CBAM Default Values from 1 January 2027: Turkish Cement, Egyptian Steel and Electricity Factors](../../policies/eu-cbam-default-values-2027.md) for the revised values.
+
 ---
 
 ## Why 2027 Is a Step-Change for CBAM Importers and Exporters
